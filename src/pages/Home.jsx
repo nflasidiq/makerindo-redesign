@@ -1,8 +1,11 @@
 import {
+  Award,
   ArrowDownRight,
   ArrowRight,
   ArrowUpRight,
   BrainCircuit,
+  BookOpen,
+  BriefcaseBusiness,
   Building2,
   CircuitBoard,
   Code2,
@@ -12,12 +15,14 @@ import {
   GraduationCap,
   LayoutGrid,
   Lightbulb,
+  MapPin,
   Monitor,
   Package,
   Radio,
   Settings2,
   Smartphone,
   Sprout,
+  Users,
 } from 'lucide-react'
 import articles from '../data/articles.json'
 import products from '../data/products.json'
@@ -69,6 +74,48 @@ const projectBreakdown = [
 ]
 
 const segments = ['Industri', 'Pemerintah', 'Militer', 'Edukasi', 'UMKM', 'Agrikultur']
+
+const missions = [
+  'Membangun sistem IT yang tepat untuk menjadi solusi, memberikan manfaat dan mendukung proses bisnis klien yang berkelanjutan.',
+  'Menjadi mitra akademisi melalui kegiatan pengajaran, magang industri, seminar, workshop, perbaikan kurikulum, dan bootcamp.',
+  'Membangun ekosistem pendidikan yang berkelanjutan.',
+]
+
+const timeline = [
+  { year: '2019', description: 'Didirikan di Bandung', icon: MapPin },
+  { year: '2021', description: 'Dubai Expo', icon: Award },
+  { year: '2023-2025', description: '106 Project', icon: BriefcaseBusiness },
+]
+
+const teamComposition = [
+  { role: 'Web Developer', percentage: '31.8%' },
+  { role: 'Embedded System', percentage: '27.3%' },
+  { role: 'Mobile Developer', percentage: '13.6%' },
+  { role: 'Admin', percentage: '4.5%' },
+  { role: 'CEO', percentage: '4.5%' },
+  { role: 'Data Scientist', percentage: '4.5%' },
+  { role: 'Technical Writer', percentage: '4.5%' },
+  { role: 'GA', percentage: '4.5%' },
+]
+
+const education = [
+  { level: 'S3', count: '2 Orang' },
+  { level: 'S2', count: '2 Orang' },
+  { level: 'S1', count: '16 Orang' },
+]
+
+const achievements = [
+  'Top 10 Cultivhacktion',
+  'Top 10 Start-Up Innovation Challenge',
+  'Top 5 Innovation - Dubai Expo 2021',
+  'Youth Economic Leadership Representative National',
+  '1st Place - JR Program (YELP) - BI Institut',
+  '2023 - Pupuk Indonesia Rovation 2022 (Persero)',
+  'Seleksi Start-Up Program - IPB-STP IPB dan Kemenkop UKM',
+  'Top 20 Start-Up 4 Industry - Inkubasi bisnis 2024 - Institut Pertanian Bogor 2024 - Kementerian Industri',
+  'Program Startup4Industry 4.0 - Kementerian Industri',
+  'Increasing Potential Business Towards Global Market',
+]
 
 function SectionHeading({ eyebrow, title, description, centered = false }) {
   return (
@@ -215,16 +262,166 @@ function Home() {
       </section>
 
       <section id="tentang" className="bg-white py-16 md:py-24">
-        <div className="mx-auto grid max-w-7xl gap-10 px-4 md:px-6 lg:grid-cols-12 lg:items-center">
-          <div className="lg:col-span-5">
-            <SectionHeading eyebrow="Tentang Makerindo" title="Build Solution Without Exception" />
+        <div className="mx-auto max-w-7xl px-4 md:px-6">
+          <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
+            <div className="lg:col-span-5">
+              <SectionHeading
+                eyebrow="Tentang Makerindo"
+                title="Build Solution Without Exception"
+              />
+            </div>
+            <div className="lg:col-span-7">
+              <p className="text-lg leading-8 text-body">
+                Makerindo adalah perusahaan IT yang berfokus pada R&amp;D, pengembangan dan produk,
+                integrasi sistem. Makerindo didirikan pada 6 Juni 2019 di Bandung.
+              </p>
+            </div>
           </div>
-          <div className="lg:col-span-7">
-            <p className="text-lg leading-8 text-body">
-              Makerindo adalah perusahaan IT yang berfokus pada R&amp;D, pengembangan dan produk,
-              integrasi sistem. Makerindo didirikan pada 6 Juni 2019 di Bandung.
-            </p>
+
+          <div className="mt-10 grid gap-5 lg:grid-cols-2">
+            <article className="rounded-2xl border border-border bg-background-light p-6 sm:p-8">
+              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-teal/10 text-blue">
+                <Building2 size={23} strokeWidth={1.8} aria-hidden="true" />
+              </div>
+              <h3 className="mt-6 font-heading text-2xl font-extrabold text-navy">Visi</h3>
+              <p className="mt-4 text-base leading-7 text-body">
+                Menjadi perusahaan IT profesional yang mampu memberikan solusi tepat, pelayanan
+                prima, kemitraan kuat dan kontribusi berkelanjutan
+              </p>
+            </article>
+
+            <article className="rounded-2xl border border-border bg-background-light p-6 sm:p-8">
+              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-teal/10 text-blue">
+                <BookOpen size={23} strokeWidth={1.8} aria-hidden="true" />
+              </div>
+              <h3 className="mt-6 font-heading text-2xl font-extrabold text-navy">Misi</h3>
+              <ul className="mt-4 space-y-4">
+                {missions.map((mission, index) => (
+                  <li key={mission} className="flex gap-3 text-sm leading-7 text-body">
+                    <span className="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-teal/10 font-mono text-[10px] font-semibold text-navy">
+                      0{index + 1}
+                    </span>
+                    <span>{mission}</span>
+                  </li>
+                ))}
+              </ul>
+            </article>
           </div>
+        </div>
+      </section>
+
+      <section id="perjalanan" className="bg-background-light py-16 md:py-24">
+        <div className="mx-auto max-w-7xl px-4 md:px-6">
+          <SectionHeading
+            eyebrow="Perjalanan"
+            title="Perjalanan Makerindo"
+            description="Tonggak perjalanan Makerindo."
+          />
+          <ol className="mt-10 grid gap-5 md:grid-cols-3">
+            {timeline.map((item, index) => {
+              const Icon = item.icon
+
+              return (
+                <li
+                  key={item.year}
+                  className="relative rounded-2xl border border-border bg-white p-6 shadow-card"
+                >
+                  {index < timeline.length - 1 && (
+                    <span
+                      aria-hidden="true"
+                      className="absolute -right-3 top-12 z-10 hidden h-px w-6 bg-teal md:block"
+                    />
+                  )}
+                  <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-teal/10 text-blue">
+                    <Icon size={22} strokeWidth={1.8} aria-hidden="true" />
+                  </span>
+                  <p className="mt-6 font-mono text-sm font-semibold text-blue">{item.year}</p>
+                  <h3 className="mt-2 font-heading text-lg font-bold leading-snug text-navy">
+                    {item.description}
+                  </h3>
+                </li>
+              )
+            })}
+          </ol>
+        </div>
+      </section>
+
+      <section id="tim" className="bg-white py-16 md:py-24">
+        <div className="mx-auto max-w-7xl px-4 md:px-6">
+          <SectionHeading
+            eyebrow="Tim Makerindo"
+            title="Tim Makerindo"
+            description="Komposisi tim dan pendidikan."
+          />
+          <div className="mt-10 grid gap-5 lg:grid-cols-12">
+            <article className="rounded-2xl border border-border bg-background-light p-6 lg:col-span-4">
+              <div className="flex items-center gap-3">
+                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-teal/10 text-blue">
+                  <Users size={21} aria-hidden="true" />
+                </span>
+                <div>
+                  <p className="font-heading text-3xl font-extrabold leading-none text-navy">20</p>
+                  <p className="mt-1 text-sm font-medium text-muted">Orang</p>
+                </div>
+              </div>
+              <p className="mt-5 border-t border-border pt-4 font-mono text-[11px] text-muted">
+                Update 01-05-2026
+              </p>
+              <h3 className="mt-7 font-heading text-base font-bold text-navy">Pendidikan Tim</h3>
+              <ul className="mt-4 grid grid-cols-3 gap-2">
+                {education.map((item) => (
+                  <li
+                    key={item.level}
+                    className="rounded-xl bg-white px-3 py-3 text-center"
+                  >
+                    <span className="block font-heading text-lg font-bold text-navy">
+                      {item.level}
+                    </span>
+                    <span className="mt-1 block text-xs text-muted">{item.count}</span>
+                  </li>
+                ))}
+              </ul>
+            </article>
+
+            <article className="rounded-2xl border border-border bg-background-light p-6 lg:col-span-8">
+              <h3 className="font-heading text-base font-bold text-navy">Komposisi Tim</h3>
+              <ul className="mt-5 grid gap-x-8 gap-y-4 sm:grid-cols-2">
+                {teamComposition.map((item) => (
+                  <li key={item.role}>
+                    <div className="mb-2 flex items-center justify-between gap-3 text-sm">
+                      <span className="text-body">{item.role}</span>
+                      <span className="font-semibold text-navy">{item.percentage}</span>
+                    </div>
+                    <div className="h-1.5 overflow-hidden rounded-full bg-white">
+                      <span
+                        className="block h-full rounded-full bg-teal"
+                        style={{ width: item.percentage }}
+                      />
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="prestasi" className="bg-background-light py-16 md:py-24">
+        <div className="mx-auto max-w-7xl px-4 md:px-6">
+          <SectionHeading eyebrow="Prestasi" title="Prestasi Makerindo" />
+          <ul className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {achievements.map((achievement) => (
+              <li
+                key={achievement}
+                className="flex items-start gap-3 rounded-2xl border border-border bg-white p-5 shadow-card"
+              >
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-teal/10 text-blue">
+                  <Award size={18} aria-hidden="true" />
+                </span>
+                <span className="pt-1 text-sm font-medium leading-6 text-navy">{achievement}</span>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

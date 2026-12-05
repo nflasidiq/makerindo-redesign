@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { ArrowUpRight, CircuitBoard, Menu, X } from 'lucide-react'
 
 const navigation = [
+  { label: 'Beranda', href: '#beranda' },
   { label: 'Tentang', href: '#tentang' },
   { label: 'Layanan', href: '#layanan' },
   { label: 'Keahlian', href: '#kompetensi' },
