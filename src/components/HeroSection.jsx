@@ -52,9 +52,9 @@ function HeroSection() {
             </div>
             <div className="mt-10 grid max-w-md grid-cols-3 gap-4 border-t border-border pt-6">
               {[
-                { value: '106', label: 'Project' },
-                { value: '64', label: 'Client' },
-                { value: '11', label: 'Partner' },
+                { value: '81+', label: 'Project' },
+                { value: '63+', label: 'Client' },
+                { value: '9+', label: 'Partner' },
               ].map((stat) => (
                 <div key={stat.label}>
                   <p className="font-heading text-2xl font-extrabold tracking-tight text-navy">

@@ -103,34 +103,6 @@ function ServicesSection() {
               )
             })}
           </div>
-
-          <div id="proses" className="mt-16 border-t border-border pt-12">
-            <SectionHeading eyebrow="Proses Kerja" title="Proses Kerja Makerindo" />
-            <ol className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-              {services.process.map((step, index) => {
-                const Icon = processIcons[step.icon]
-
-                return (
-                  <li
-                    key={step.title}
-                    className="rounded-2xl border border-border bg-white p-5 sm:p-6"
-                  >
-                    <div className="flex items-center justify-between">
-                      <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-background-light text-blue">
-                        <Icon size={20} strokeWidth={1.8} aria-hidden="true" />
-                      </span>
-                      <span className="font-mono text-xs font-semibold text-muted">
-                        {String(index + 1).padStart(2, '0')}
-                      </span>
-                    </div>
-                    <h4 className="mt-5 font-heading text-base font-bold leading-snug text-navy">
-                      {step.title}
-                    </h4>
-                  </li>
-                )
-              })}
-            </ol>
-          </div>
         </div>
       </div>
     </section>

@@ -19,6 +19,7 @@ function Home() {
       <ProductsSection />
       <ServicesSection />
       {/* karir section */}
+      {/* FAQ section */}
       <ArticlesSection />
       <ContactSection />
     </main>
