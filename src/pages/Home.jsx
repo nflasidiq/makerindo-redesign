@@ -744,6 +744,7 @@ function Home() {
         <dialog
           ref={articleDialogRef}
           aria-labelledby="article-dialog-title"
+          aria-describedby="article-dialog-content"
           onClose={() => setSelectedArticle(null)}
           onCancel={(event) => {
             event.preventDefault()
@@ -795,10 +796,18 @@ function Home() {
                   <X size={18} aria-hidden="true" />
                 </button>
               </div>
-              <div className="min-h-0 overflow-y-auto px-6 py-6 sm:px-8 sm:py-8">
-                <p className="whitespace-pre-line text-sm leading-7 text-body sm:text-base sm:leading-8">
-                  {selectedArticle.excerpt}
-                </p>
+              <div
+                id="article-dialog-content"
+                className="min-h-0 overflow-y-auto px-6 py-6 sm:px-8 sm:py-8"
+              >
+                {selectedArticle.content.split('\n\n').map((paragraph, index) => (
+                  <p
+                    key={index}
+                    className="mb-5 text-sm leading-7 text-body last:mb-0 sm:text-base sm:leading-8"
+                  >
+                    {paragraph}
+                  </p>
+                ))}
               </div>
             </div>
           )}
