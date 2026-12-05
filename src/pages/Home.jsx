@@ -15,13 +15,10 @@ function Home() {
     <main id="main-content">
       <HeroSection />
       <AboutSection />
-      <JourneySection />
-      <TeamSection />
-      <AchievementsSection />
-      <ServicesSection />
-      <ProductsSection />
       <ProjectsSection />
-      <StatisticsSection />
+      <ProductsSection />
+      <ServicesSection />
+      {/* karir section */}
       <ArticlesSection />
       <ContactSection />
     </main>

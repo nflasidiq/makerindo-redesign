@@ -4,9 +4,9 @@ import { ArrowUpRight, CircuitBoard, Menu, X } from 'lucide-react'
 const navigation = [
   { label: 'Beranda', href: '#beranda' },
   { label: 'Tentang', href: '#tentang' },
-  { label: 'Layanan', href: '#layanan' },
-  { label: 'Produk', href: '#produk' },
   { label: 'Proyek', href: '#proyek' },
+  { label: 'Produk', href: '#produk' },
+  { label: 'Karir', href: '#karir' },
   { label: 'Artikel', href: '#artikel' },
 ]
 
