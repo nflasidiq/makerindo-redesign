@@ -1,5 +1,6 @@
 import AboutSection from '../components/AboutSection.jsx'
 import ArticlesSection from '../components/ArticlesSection.jsx'
+import CareerSection from '../components/CareerSection.jsx'
 import ContactSection from '../components/ContactSection.jsx'
 import HeroSection from '../components/HeroSection.jsx'
 import ProductsSection from '../components/ProductsSection.jsx'
@@ -14,7 +15,7 @@ function Home() {
       <ProjectsSection />
       <ProductsSection />
       <ServicesSection />
-      {/* karir section */}
+      <CareerSection />
       {/* FAQ section */}
       <ArticlesSection />
       <ContactSection />
