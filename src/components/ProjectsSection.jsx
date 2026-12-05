@@ -5,24 +5,26 @@ function ProjectsSection() {
   return (
     <section id="proyek" className="bg-white py-16 md:py-24">
       <div className="mx-auto max-w-7xl px-4 md:px-6">
-        <SectionHeading
-          eyebrow="Proyek"
-          title="Proyek berdasarkan segmen"
-          description="Jumlah project Makerindo untuk setiap segmen."
-        />
-        <div className="items-center mt-8 grid max-w-md grid-cols-3 gap-4 border-t border-border pt-6">
-          {[
-            { value: '81+', label: 'Project' },
-            { value: '63+', label: 'Client' },
-            { value: '9+', label: 'Partner' },
-          ].map((stat) => (
-            <div key={stat.label}>
-              <p className="font-heading text-2xl font-extrabold tracking-tight text-navy">
-                {stat.value}
-              </p>
-              <p className="mt-1 text-xs font-medium text-muted">{stat.label}</p>
-            </div>
-          ))}
+        <div className="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
+          <SectionHeading
+            eyebrow="Proyek"
+            title="Proyek berdasarkan segmen"
+            description="Jumlah project Makerindo untuk setiap segmen."
+          />
+          <div className="mx-auto grid w-full max-w-md grid-cols-3 gap-4 border-t border-border pt-6 text-center lg:mx-0 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
+            {[
+              { value: '81+', label: 'Project' },
+              { value: '63+', label: 'Client' },
+              { value: '9+', label: 'Partner' },
+            ].map((stat) => (
+              <div key={stat.label}>
+                <p className="font-heading text-2xl font-extrabold tracking-tight text-navy">
+                  {stat.value}
+                </p>
+                <p className="mt-1 text-xs font-medium text-muted">{stat.label}</p>
+              </div>
+            ))}
+          </div>
         </div>
         <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {projects.map((project) => (
