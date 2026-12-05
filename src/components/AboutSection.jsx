@@ -9,7 +9,7 @@ const missions = [
 
 function AboutSection() {
   return (
-    <section id="tentang" className="bg-white py-16 md:py-24">
+    <section id="tentang" className="bg-white py-16 md:py-12">
       <div className="mx-auto max-w-7xl px-4 md:px-6">
         <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-5">

@@ -42,7 +42,7 @@ const processIcons = {
 
 function ServicesSection() {
   return (
-    <section id="layanan" className="bg-background-light py-16 md:py-24">
+    <section id="layanan" className="bg-background-light py-16 md:py-12">
       <div className="mx-auto max-w-7xl px-4 md:px-6">
         <SectionHeading
           eyebrow="Layanan"

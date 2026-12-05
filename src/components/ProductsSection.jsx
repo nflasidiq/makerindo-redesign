@@ -10,7 +10,7 @@ const productIcons = {
 
 function ProductsSection() {
   return (
-    <section id="produk" className="bg-background-light py-16 md:py-24">
+    <section id="produk" className="bg-background-light py-16 md:py-12">
       <div className="mx-auto max-w-7xl px-4 md:px-6">
         <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
           <SectionHeading

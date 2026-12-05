@@ -3,7 +3,7 @@ import SectionHeading from './ui/SectionHeading.jsx'
 
 function ProjectsSection() {
   return (
-    <section id="proyek" className="bg-white py-16 md:py-24">
+    <section id="proyek" className="bg-white py-16 md:py-12">
       <div className="mx-auto max-w-7xl px-4 md:px-6">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
           <SectionHeading

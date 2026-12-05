@@ -18,7 +18,7 @@ function HeroSection() {
   return (
     <>
       <section id="beranda" className="overflow-hidden bg-background-light">
-        <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 pb-16 pt-12 md:px-6 md:pb-20 md:pt-16 lg:grid-cols-2 lg:gap-10 lg:py-24">
+        <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 pb-16 pt-12 md:px-6 md:pb-20 md:pt-16 lg:grid-cols-2 lg:gap-10 lg:py-2">
           <div className="relative z-10">
             <p className="mb-6 inline-flex items-center gap-2 rounded-full border border-border bg-white px-4 py-2 text-xs font-semibold text-blue shadow-card">
               <span className="h-2 w-2 rounded-full bg-teal" />

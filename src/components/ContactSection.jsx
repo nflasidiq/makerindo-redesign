@@ -3,7 +3,7 @@ import SectionHeading from './ui/SectionHeading.jsx'
 
 function ContactSection() {
   return (
-    <section id="kontak" className="bg-background-light py-16 md:py-24">
+    <section id="kontak" className="bg-background-light py-16 md:py-12">
       <div className="mx-auto max-w-7xl px-4 md:px-6">
         <div className="relative overflow-hidden rounded-[2rem] bg-navy px-6 py-10 sm:px-10 sm:py-12 lg:px-14">
           <div className="absolute -right-16 -top-24 h-72 w-72 rounded-full border border-white/10" />
