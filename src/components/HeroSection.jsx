@@ -50,20 +50,6 @@ function HeroSection() {
                 <ArrowUpRight size={18} aria-hidden="true" />
               </a>
             </div>
-            <div className="mt-10 grid max-w-md grid-cols-3 gap-4 border-t border-border pt-6">
-              {[
-                { value: '81+', label: 'Project' },
-                { value: '63+', label: 'Client' },
-                { value: '9+', label: 'Partner' },
-              ].map((stat) => (
-                <div key={stat.label}>
-                  <p className="font-heading text-2xl font-extrabold tracking-tight text-navy">
-                    {stat.value}
-                  </p>
-                  <p className="mt-1 text-xs font-medium text-muted">{stat.label}</p>
-                </div>
-              ))}
-            </div>
           </div>
           <HeroIllustration />
         </div>
