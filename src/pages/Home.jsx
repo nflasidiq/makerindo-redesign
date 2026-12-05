@@ -1,3 +1,4 @@
+import { useRef, useState } from 'react'
 import {
   Award,
   ArrowDownRight,
@@ -24,6 +25,7 @@ import {
   Smartphone,
   Sprout,
   Users,
+  X,
 } from 'lucide-react'
 import articles from '../data/articles.json'
 import products from '../data/products.json'
@@ -179,6 +181,26 @@ function ArticleArtwork({ article }) {
 }
 
 function Home() {
+  const [activeArticleCategory, setActiveArticleCategory] = useState('Semua')
+  const [selectedArticle, setSelectedArticle] = useState(null)
+  const articleDialogRef = useRef(null)
+  const articleCategories = ['Semua', ...new Set(articles.map((article) => article.category))]
+  const filteredArticles =
+    activeArticleCategory === 'Semua'
+      ? articles
+      : articles.filter((article) => article.category === activeArticleCategory)
+
+  function openArticle(article) {
+    setSelectedArticle(article)
+    const dialog = articleDialogRef.current
+    if (dialog && !dialog.open) dialog.showModal()
+  }
+
+  function closeArticle() {
+    const dialog = articleDialogRef.current
+    if (dialog && dialog.open) dialog.close()
+  }
+
   return (
     <main id="main-content">
       <section id="beranda" className="overflow-hidden bg-background-light">
@@ -661,8 +683,29 @@ function Home() {
             title="Wawasan teknologi"
             description="Artikel terbaru Makerindo."
           />
+          <div
+            className="mt-8 flex flex-wrap gap-2"
+            role="group"
+            aria-label="Filter kategori artikel"
+          >
+            {articleCategories.map((category) => (
+              <button
+                key={category}
+                type="button"
+                aria-pressed={activeArticleCategory === category}
+                onClick={() => setActiveArticleCategory(category)}
+                className={`rounded-full border px-4 py-2 text-sm font-semibold transition ${
+                  activeArticleCategory === category
+                    ? 'border-navy bg-navy text-white'
+                    : 'border-border bg-white text-body hover:border-blue hover:text-blue'
+                }`}
+              >
+                {category}
+              </button>
+            ))}
+          </div>
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {articles.map((article) => (
+            {filteredArticles.map((article) => (
               <article
                 key={article.id}
                 className="overflow-hidden rounded-2xl border border-border bg-white shadow-card transition duration-200 hover:-translate-y-1 hover:shadow-soft"
@@ -683,20 +726,83 @@ function Home() {
                   <h3 className="mt-4 font-heading text-lg font-bold leading-snug text-navy">
                     {article.title}
                   </h3>
-                  <p className="mt-3 text-sm leading-6 text-body">{article.excerpt}</p>
-                  <a
-                    href="#artikel"
+                  <p className="mt-3 line-clamp-3 text-sm leading-6 text-body">{article.excerpt}</p>
+                  <button
+                    type="button"
+                    onClick={() => openArticle(article)}
                     className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-blue transition hover:text-navy"
                     aria-label={`Baca selengkapnya: ${article.title}`}
                   >
                     Baca Selengkapnya
-                    <ArrowUpRight size={15} aria-hidden="true" />
-                  </a>
+                    <BookOpen size={15} aria-hidden="true" />
+                  </button>
                 </div>
               </article>
             ))}
           </div>
         </div>
+        <dialog
+          ref={articleDialogRef}
+          aria-labelledby="article-dialog-title"
+          onClose={() => setSelectedArticle(null)}
+          onCancel={(event) => {
+            event.preventDefault()
+            closeArticle()
+          }}
+          onKeyDown={(event) => {
+            if (event.key === 'Escape') {
+              event.preventDefault()
+              closeArticle()
+            }
+          }}
+          onClick={(event) => {
+            if (event.target === event.currentTarget) event.currentTarget.close()
+          }}
+          className="m-auto max-h-[85vh] w-[calc(100%-2rem)] max-w-3xl overflow-hidden rounded-3xl border-0 bg-transparent p-0 shadow-soft backdrop:bg-navy/70"
+        >
+          {selectedArticle && (
+            <div className="flex max-h-[85vh] flex-col bg-white">
+              <div className="flex items-start justify-between gap-5 border-b border-border p-6 sm:p-8">
+                <div>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="rounded-full bg-teal/10 px-3 py-1 text-[10px] font-semibold text-navy">
+                      {selectedArticle.category}
+                    </span>
+                    <time
+                      dateTime={selectedArticle.date}
+                      className="font-mono text-[10px] font-medium text-muted"
+                    >
+                      {formatArticleDate(selectedArticle.date)}
+                    </time>
+                    <span className="font-mono text-[10px] font-medium text-muted">
+                      {selectedArticle.author}
+                    </span>
+                  </div>
+                  <h2
+                    id="article-dialog-title"
+                    className="mt-4 font-heading text-xl font-extrabold leading-snug text-navy sm:text-2xl"
+                  >
+                    {selectedArticle.title}
+                  </h2>
+                </div>
+                <button
+                  type="button"
+                  onClick={closeArticle}
+                  aria-label="Tutup artikel"
+                  autoFocus
+                  className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-border text-navy transition hover:bg-background-light focus:outline-none focus:ring-4 focus:ring-teal/20"
+                >
+                  <X size={18} aria-hidden="true" />
+                </button>
+              </div>
+              <div className="min-h-0 overflow-y-auto px-6 py-6 sm:px-8 sm:py-8">
+                <p className="whitespace-pre-line text-sm leading-7 text-body sm:text-base sm:leading-8">
+                  {selectedArticle.excerpt}
+                </p>
+              </div>
+            </div>
+          )}
+        </dialog>
       </section>
 
       <section id="kontak" className="bg-background-light py-16 md:py-24">
