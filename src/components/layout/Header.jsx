@@ -6,6 +6,7 @@ const navigation = [
   { label: 'Tentang', href: '#tentang' },
   { label: 'Layanan', href: '#layanan' },
   { label: 'Produk', href: '#produk' },
+  { label: 'Proyek', href: '#proyek' },
   { label: 'Artikel', href: '#artikel' },
 ]
 

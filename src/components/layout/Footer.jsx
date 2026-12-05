@@ -4,6 +4,7 @@ const footerLinks = [
   { label: 'Tentang Makerindo', href: '#tentang' },
   { label: 'Layanan', href: '#layanan' },
   { label: 'Produk', href: '#produk' },
+  { label: 'Proyek', href: '#proyek' },
   { label: 'Artikel', href: '#artikel' },
 ]
 
