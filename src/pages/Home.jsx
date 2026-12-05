@@ -103,7 +103,7 @@ function HeroIllustration() {
       role="img"
       aria-label="Makerindo"
     >
-      <span className="font-heading text-4xl font-extrabold tracking-[-0.05em] text-navy sm:text-5xl">
+      <span className="rounded-lg border border-blue/40 px-6 py-3 font-heading text-4xl font-extrabold tracking-[-0.05em] text-navy sm:text-5xl">
         MAKERINDO
       </span>
     </div>
