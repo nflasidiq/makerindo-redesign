@@ -1,0 +1,21 @@
+[
+  {
+    "name": "IoT Trainer V.1.0",
+    "description": "Modul pelatihan IoT dasar dengan perangkat + modul trainer.",
+    "year": "2019",
+    "tags": ["IoT", "Pelatihan"],
+    "icon": "trainer"
+  },
+  {
+    "name": "NutriPINT / Nutriferads",
+    "description": "Aplikasi mobile untuk precision agriculture, kontrol & monitoring tanaman dengan IoT Node, pakai IoT + Edge Computing + Machine Learning.",
+    "tags": ["IoT", "Edge Computing", "Machine Learning"],
+    "icon": "agriculture"
+  },
+  {
+    "name": "Bitanic",
+    "description": "Aplikasi mobile precision farming, IoT + Edge Computing + Machine Learning.",
+    "tags": ["IoT", "Edge Computing", "Machine Learning"],
+    "icon": "farming"
+  }
+]

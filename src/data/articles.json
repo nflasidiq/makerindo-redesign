@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "slug": "industri-manufaktur-butuh-talenta-digital",
+    "title": "Industri Manufaktur Indonesia Mulai Membutuhkan Lebih Banyak Talenta Digital",
+    "date": "2026-12-03",
+    "author": "Admin",
+    "category": "Manufaktur",
+    "excerpt": "Perkembangan industri manufaktur tidak lagi hanya bergantung pada kemampuan produksi dan penggunaan mesin. Kebutuhan terhadap tenaga kerja yang memiliki keterampilan digital juga semakin..."
+  },
+  {
+    "id": 2,
+    "slug": "digitalisasi-ijazah-layanan-akademik-kampus",
+    "title": "Digitalisasi Ijazah Mulai Diperluas, Layanan Akademik Kampus Semakin...",
+    "date": "2026-12-02",
+    "author": "Admin",
+    "category": "Digitalisasi Pendidikan",
+    "excerpt": "Pemanfaatan teknologi digital di sektor pendidikan tinggi terus berkembang. Salah satu perubahan yang mulai diperkuat adalah digitalisasi dokumen akademik, termasuk penerbitan dan..."
+  },
+  {
+    "id": 3,
+    "slug": "teknologi-berorientasi-manusia-industri",
+    "title": "Teknologi Berorientasi Manusia Jadi Fokus Baru dalam Pengembangan Industri",
+    "date": "2026-12-01",
+    "author": "Admin",
+    "category": "Human-Centered Engineering",
+    "excerpt": "Perkembangan teknologi industri tidak hanya menuntut sistem yang semakin canggih, tetapi juga membutuhkan perhatian terhadap manusia yang menggunakannya. Konsep Human-Centered Engineering..."
+  },
+  {
+    "id": 4,
+    "slug": "virtual-reality-pelatihan-pengelasan",
+    "title": "Teknologi Virtual Reality Hadirkan Cara Baru dalam Pelatihan Pengelasan",
+    "date": "2026-11-30",
+    "author": "Admin",
+    "category": "Virtual Reality",
+    "excerpt": "Perkembangan teknologi digital mulai menghadirkan pendekatan baru dalam dunia pendidikan vokasi dan pelatihan industri. Salah satunya melalui penggunaan Virtual Reality (VR)..."
+  },
+  {
+    "id": 5,
+    "slug": "indonesia-perkuat-industri-chip",
+    "title": "Indonesia Perkuat Industri Chip, Peluang Besar Terbuka di Pasar Teknologi",
+    "date": "2026-11-27",
+    "author": "Admin",
+    "category": "Teknologi Chip",
+    "excerpt": "Indonesia mulai memperkuat langkahnya untuk mengembangkan industri semikonduktor atau teknologi chip. Komponen kecil yang menjadi bagian penting dalam berbagai perangkat elektronik..."
+  },
+  {
+    "id": 6,
+    "slug": "ai-mengukur-kualitas-pembelajaran-perguruan-tinggi",
+    "title": "AI Mulai Digunakan untuk Mengukur Kualitas Pembelajaran di Perguruan Tinggi",
+    "date": "2026-11-26",
+    "author": "Admin",
+    "category": "Artificial Intelligence",
+    "excerpt": "Pemanfaatan kecerdasan buatan (Artificial Intelligence/AI) di sektor pendidikan semakin berkembang. Teknologi ini tidak hanya digunakan sebagai alat bantu dalam proses belajar meng..."
+  }
+]

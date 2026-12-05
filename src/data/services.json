@@ -1,0 +1,34 @@
+{
+  "coreBusiness": [
+    {
+      "title": "IT Consultant",
+      "eyebrow": "Konsultasi Solutif",
+      "description": "Memberikan layanan konsultasi dalam menyelesaikan masalah berbasis IT.",
+      "icon": "consultant"
+    },
+    {
+      "title": "IT Developer (Hardware & Software)",
+      "eyebrow": "R&D Terpadu",
+      "description": "Memberikan layanan penelitian dan pengembangan (R&D) terpadu dalam menghasilkan draft solusi pembuatan dan pengembangan produk.",
+      "icon": "developer"
+    },
+    {
+      "title": "Learning Partner",
+      "eyebrow": "Mitra Akademisi",
+      "description": "Menjadi mitra akademisi melalui pengajaran, magang industri, seminar, workshop, dll.",
+      "icon": "learning"
+    }
+  ],
+  "competencies": [
+    { "title": "Web Programming", "icon": "code" },
+    { "title": "Desktop Programming", "icon": "desktop" },
+    { "title": "Mobile Programming", "icon": "mobile" },
+    { "title": "Internet of Things", "icon": "iot" },
+    { "title": "Embedded System", "icon": "embedded" },
+    { "title": "Design UI/UX", "icon": "design" },
+    { "title": "Product Design", "icon": "product" },
+    { "title": "Data Science", "icon": "data" },
+    { "title": "Machine Learning", "icon": "machine-learning" },
+    { "title": "Business Optimization", "icon": "optimization" }
+  ]
+}
