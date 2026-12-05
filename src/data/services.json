@@ -20,15 +20,43 @@
     }
   ],
   "competencies": [
-    { "title": "Web Programming", "icon": "code" },
-    { "title": "Desktop Programming", "icon": "desktop" },
-    { "title": "Mobile Programming", "icon": "mobile" },
-    { "title": "Internet of Things", "icon": "iot" },
-    { "title": "Embedded System", "icon": "embedded" },
-    { "title": "Design UI/UX", "icon": "design" },
-    { "title": "Product Design", "icon": "product" },
-    { "title": "Data Science", "icon": "data" },
-    { "title": "Machine Learning", "icon": "machine-learning" },
-    { "title": "Business Optimization", "icon": "optimization" }
+    {
+      "title": "Web Programming",
+      "icon": "code"
+    },
+    {
+      "title": "Desktop Programming",
+      "icon": "desktop"
+    },
+    {
+      "title": "Mobile Programming",
+      "icon": "mobile"
+    },
+    {
+      "title": "Internet of Things",
+      "icon": "iot"
+    },
+    {
+      "title": "Embedded System",
+      "icon": "embedded"
+    },
+    {
+      "title": "Design UI/UX",
+      "icon": "design"
+    },
+    {
+      "title": "Product Design",
+      "icon": "product"
+    },
+    {
+      "title": "Business Optimization",
+      "icon": "optimization"
+    }
+  ],
+  "process": [
+    { "title": "Konsultasi", "icon": "consultation" },
+    { "title": "R&D / Draft Solusi", "icon": "research" },
+    { "title": "Development", "icon": "development" },
+    { "title": "Testing & Serah Terima", "icon": "handover" }
   ]
 }

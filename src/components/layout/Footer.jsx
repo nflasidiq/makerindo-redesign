@@ -43,7 +43,7 @@ function Footer() {
             {serviceLinks.map((service) => (
               <li key={service}>
                 <a
-                  href="#kompetensi"
+                  href="#layanan"
                   className="text-sm text-white/65 transition hover:text-teal"
                 >
                   {service}
