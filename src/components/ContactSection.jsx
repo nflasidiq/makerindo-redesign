@@ -215,7 +215,7 @@ function ContactSection() {
                 </h4>
                 <p className="mt-1 text-body">
                   LinkedIn: Makerindo Prima Solusi · Instagram: @makerdotindo ·
-                  YouTube: Makerindo · Tokopedia: Toko Makerindo Online
+                  YouTube: Makerindo
                 </p>
               </div>
             </div>

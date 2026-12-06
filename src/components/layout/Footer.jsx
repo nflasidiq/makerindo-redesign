@@ -123,7 +123,6 @@ function Footer() {
             <li className="pl-7">LinkedIn: Makerindo Prima Solusi</li>
             <li className="pl-7">Instagram: @makerdotindo</li>
             <li className="pl-7">YouTube: Makerindo</li>
-            <li className="pl-7">Tokopedia - Toko Makerindo Online</li>
           </ul>
         </div>
       </div>
