@@ -95,6 +95,18 @@ function CareerSection() {
             );
           })}
         </div>
+        <figure className="mt-10 rounded-2xl border border-border bg-background-light px-6 py-8 text-center sm:px-10">
+          <figcaption className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-blue">
+            Quotes of the Day
+          </figcaption>
+          <blockquote className="mx-auto mt-4 max-w-3xl font-heading text-lg font-bold leading-relaxed text-navy sm:text-xl">
+            “The only thing worth writing about is the human heart in conflict
+            with itself.”
+          </blockquote>
+          <figcaption className="mt-3 font-mono text-sm font-medium text-navy/70">
+            — William Faulkner
+          </figcaption>
+        </figure>
       </div>
     </section>
   );
