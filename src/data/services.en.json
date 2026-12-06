@@ -1,0 +1,62 @@
+{
+  "coreBusiness": [
+    {
+      "title": "Solution-Focused IT Consulting",
+      "eyebrow": "IT Consulting",
+      "description": "Providing consulting services to solve IT-related challenges.",
+      "icon": "consultant"
+    },
+    {
+      "title": "Integrated Research & Development",
+      "eyebrow": "Integrated R&D",
+      "description": "Providing integrated research and development services to create solution concepts for product design and development.",
+      "icon": "research"
+    },
+    {
+      "title": "Hardware & Software Development",
+      "eyebrow": "IT Development",
+      "description": "Providing solutions for product creation and development.",
+      "icon": "developer"
+    },
+    {
+      "title": "Learning Partner",
+      "eyebrow": "Academic Partnership",
+      "description": "Partnering with academia through teaching, industry internships, seminars, workshops, and more.",
+      "icon": "learning"
+    }
+  ],
+  "competencies": [
+    {
+      "title": "Web Programming",
+      "icon": "code"
+    },
+    {
+      "title": "Desktop Programming",
+      "icon": "desktop"
+    },
+    {
+      "title": "Mobile Programming",
+      "icon": "mobile"
+    },
+    {
+      "title": "Internet of Things (IoT)",
+      "icon": "iot"
+    },
+    {
+      "title": "Embedded Systems",
+      "icon": "embedded"
+    },
+    {
+      "title": "UI/UX Design",
+      "icon": "design"
+    },
+    {
+      "title": "Product Design",
+      "icon": "product"
+    },
+    {
+      "title": "Business Optimization",
+      "icon": "optimization"
+    }
+  ]
+}

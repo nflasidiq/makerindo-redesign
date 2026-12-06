@@ -1,0 +1,10 @@
+[
+  { "label": "Military", "count": 11 },
+  { "label": "Industry", "count": 47 },
+  { "label": "Government", "count": 11 },
+  { "label": "MSMEs", "count": 4 },
+  { "label": "Education", "count": 12 },
+  { "label": "Agriculture", "count": 16 },
+  { "label": "Environment & Mitigation", "count": 3 },
+  { "label": "Civilization", "count": 2 }
+]

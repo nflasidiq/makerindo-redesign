@@ -1,0 +1,226 @@
+{
+  "meta": {
+    "title": "Makerindo",
+    "description": "Makerindo menghadirkan solusi IT untuk sistem tertanam, website, aplikasi desktop dan mobile, serta Internet of Things."
+  },
+  "common": {
+    "skipToContent": "Lewati ke konten utama",
+    "homeLink": "Makerindo, ke beranda",
+    "contact": "Hubungi Kami",
+    "whatsApp": "Hubungi melalui WhatsApp",
+    "email": "Kirim Email"
+  },
+  "header": {
+    "mainNavigation": "Navigasi utama",
+    "mobileNavigation": "Navigasi mobile",
+    "nav": {
+      "home": "Beranda",
+      "about": "Tentang",
+      "projects": "Proyek",
+      "products": "Produk",
+      "services": "Layanan",
+      "career": "Karir",
+      "faq": "FAQ",
+      "articles": "Artikel"
+    },
+    "download": "Unduh",
+    "downloads": {
+      "portfolio": "Portofolio",
+      "companyProfile": "Profil Perusahaan",
+      "logo": "Logo"
+    },
+    "downloadFilenames": {
+      "portfolio": "Portofolio Proyek Makerindo.pdf",
+      "companyProfile": "Profil Perusahaan Makerindo.pdf",
+      "logo": "Makerindo-Logo.png"
+    },
+    "language": "Pilih bahasa",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu"
+  },
+  "hero": {
+    "since": "Sejak 2019 · Bandung",
+    "titleFirst": "Build Solution",
+    "titleSecond": "Without Exception",
+    "description": "Sebagai konsultan IT terkemuka, Makerindo Prima Solusi berfokus pada solusi Internet of Things (IoT) serta menyediakan dukungan menyeluruh untuk aplikasi mobile, web, dan desktop. Keahlian kami ditunjukkan melalui kolaborasi dalam berbagai proyek internasional.",
+    "servicesButton": "Lihat Layanan",
+    "contactButton": "Hubungi Kami",
+    "segmentsLabel": "Segmen yang dilayani",
+    "segmentsTitle": "Dipercaya oleh berbagai segmen",
+    "segments": {
+      "industry": "Industri",
+      "government": "Pemerintah",
+      "military": "Militer",
+      "education": "Pendidikan",
+      "msme": "UMKM",
+      "agriculture": "Pertanian"
+    },
+    "illustrationLabel": "Ilustrasi Makerindo"
+  },
+  "about": {
+    "eyebrow": "Tentang Makerindo",
+    "title": "Build Solution Without Exception",
+    "description": "Makerindo adalah perusahaan IT yang berfokus pada penelitian dan pengembangan (R&D), pengembangan produk, dan integrasi sistem. Makerindo didirikan pada 6 Juni 2019 di Bandung.",
+    "vision": "Visi",
+    "visionText": "Menjadi perusahaan IT profesional yang mampu memberikan solusi tepat, pelayanan prima, kemitraan kuat, dan kontribusi berkelanjutan.",
+    "mission": "Misi",
+    "missions": [
+      "Membangun sistem IT yang tepat untuk menjadi solusi, memberikan manfaat, dan mendukung proses bisnis klien yang berkelanjutan.",
+      "Menjadi mitra akademisi melalui kegiatan pengajaran, magang industri, seminar, lokakarya, perbaikan kurikulum, dan bootcamp.",
+      "Membangun ekosistem pendidikan yang berkelanjutan."
+    ]
+  },
+  "projects": {
+    "eyebrow": "Proyek",
+    "title": "Proyek Berdasarkan Segmen",
+    "description": "Jumlah proyek Makerindo untuk setiap segmen.",
+    "stats": {
+      "projects": "Proyek",
+      "clients": "Klien",
+      "partners": "Mitra"
+    },
+    "projectUnit": "proyek"
+  },
+  "products": {
+    "eyebrow": "Produk Unggulan",
+    "title": "Produk Makerindo",
+    "description": "Produk unggulan Makerindo."
+  },
+  "services": {
+    "eyebrow": "Layanan",
+    "title": "Layanan & Kompetensi",
+    "description": "Layanan utama dan kompetensi Makerindo.",
+    "coreBusiness": "Layanan Utama",
+    "competenciesTitle": "8 Kompetensi Utama"
+  },
+  "career": {
+    "eyebrow": "Karir",
+    "title": "Tumbuh Bersama Teknologi",
+    "description": "Saat ini belum ada lowongan aktif. Tiga posisi berikut adalah contoh jalur karier berdasarkan kompetensi Makerindo, bukan informasi rekrutmen.",
+    "examplePosition": "Contoh Posisi",
+    "competenciesLabel": "Kompetensi untuk {{title}}",
+    "apply": "Lamar Posisi",
+    "applyAria": "Tanyakan peluang karir untuk posisi {{title}} melalui email",
+    "emailSubject": "Minat Karier - {{title}}",
+    "quoteTitle": "Kutipan Hari Ini",
+    "quoteText": "Satu-satunya hal yang layak ditulis adalah hati manusia yang dilanda konflik batin.",
+    "quoteAuthor": "William Faulkner",
+    "cards": [
+      {
+        "id": "software",
+        "title": "Pengembang Perangkat Lunak",
+        "description": "Mengembangkan solusi aplikasi web, desktop, atau mobile sesuai kebutuhan pengguna.",
+        "competencies": ["code", "desktop", "mobile"]
+      },
+      {
+        "id": "iot",
+        "title": "Insinyur IoT & Sistem Tertanam",
+        "description": "Merancang solusi yang menghubungkan perangkat sistem tertanam dengan sistem Internet of Things.",
+        "competencies": ["iot", "embedded"]
+      },
+      {
+        "id": "product",
+        "title": "Desainer Produk & UI/UX",
+        "description": "Merancang produk digital dengan memperhatikan kebutuhan pengguna dan tujuan bisnis.",
+        "competencies": ["design", "product", "optimization"]
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Pertanyaan yang Sering Diajukan",
+    "title": "FAQ Makerindo",
+    "description": "Sebagai perusahaan IoT terkemuka, kami berdedikasi menyediakan sumber edukasi yang menyeluruh dan menjawab pertanyaan umum untuk membantu klien kami.",
+    "items": [
+      {
+        "id": "makerindo",
+        "question": "Apa itu Makerindo?",
+        "answer": "Makerindo adalah perusahaan IT yang berfokus pada penelitian dan pengembangan, pengembangan produk, serta integrasi sistem."
+      },
+      {
+        "id": "location",
+        "question": "Di mana lokasi Makerindo?",
+        "answer": "Makerindo didirikan di Bandung, Indonesia, pada 6 Juni 2019."
+      },
+      {
+        "id": "services",
+        "question": "Layanan apa yang ditawarkan Makerindo?",
+        "answer": "Makerindo menyediakan konsultasi IT, penelitian dan pengembangan perangkat keras maupun lunak, integrasi sistem, serta kemitraan pembelajaran. Kompetensinya mencakup pemrograman web, desktop, dan mobile; IoT; sistem tertanam; desain UI/UX dan produk; serta optimasi bisnis."
+      },
+      {
+        "id": "order",
+        "question": "Bagaimana cara memesan produk Makerindo?",
+        "answer": "Hubungi Makerindo melalui email atau WhatsApp di bagian Kontak untuk menanyakan produk dan proses pemesanannya. Makerindo juga mencantumkan Toko Makerindo Online di Tokopedia."
+      }
+    ],
+    "contactPrompt": "Masih punya pertanyaan?",
+    "contactButton": "Hubungi Makerindo"
+  },
+  "articles": {
+    "eyebrow": "Artikel Terbaru",
+    "title": "Wawasan Teknologi",
+    "description": "Artikel terbaru Makerindo.",
+    "filterLabel": "Filter kategori artikel",
+    "allCategories": "Semua",
+    "readMore": "Baca Selengkapnya",
+    "readMoreAria": "Baca selengkapnya: {{title}}",
+    "artworkAria": "Ilustrasi artikel: {{category}}"
+  },
+  "articleModal": {
+    "close": "Tutup artikel"
+  },
+  "contact": {
+    "eyebrow": "Hubungi Makerindo",
+    "title": "Punya ide produk? Bangun bersama Makerindo",
+    "whatsAppButton": "Hubungi melalui WhatsApp",
+    "emailButton": "Kirim Email",
+    "formEyebrow": "Formulir Kontak",
+    "formTitle": "Ceritakan kebutuhan Anda",
+    "formDescription": "Isi formulir berikut untuk menyiapkan pesan melalui email.",
+    "name": "Nama",
+    "email": "Email",
+    "company": "Perusahaan",
+    "optional": "(opsional)",
+    "need": "Jenis Kebutuhan",
+    "needPlaceholder": "Pilih jenis kebutuhan",
+    "needs": {
+      "consultant": "Konsultan IT",
+      "developer": "Developer IT",
+      "learning": "Mitra Pembelajaran",
+      "other": "Lainnya"
+    },
+    "message": "Pesan",
+    "emailNote": "Tombol ini membuka aplikasi email Anda. Pesan belum terkirim sampai Anda mengirimkannya dari aplikasi tersebut.",
+    "submit": "Lanjutkan ke email",
+    "emailSubject": "Kebutuhan {{need}} - {{name}}",
+    "emailCompany": "Perusahaan",
+    "companyMissing": "Tidak dicantumkan",
+    "emailNeed": "Jenis Kebutuhan",
+    "emailMessage": "Pesan",
+    "contactInfo": "Informasi Kontak",
+    "address": "Alamat",
+    "website": "Situs Web",
+    "media": "Media dan Marketplace",
+    "mediaText": "LinkedIn: Makerindo Prima Solusi · Instagram: @makerdotindo · YouTube: Makerindo",
+    "mapTitle": "Peta Makerindo di Cipagalo, Bojongsoang, Kabupaten Bandung"
+  },
+  "footer": {
+    "services": "Layanan",
+    "links": "Tautan",
+    "contact": "Kontak",
+    "tagline": "Build Solution Without Exception",
+    "companyDescription": "Makerindo adalah perusahaan IT yang berfokus pada penelitian dan pengembangan, pengembangan produk, dan integrasi sistem. Makerindo didirikan pada 6 Juni 2019 di Bandung.",
+    "linksList": {
+      "about": "Tentang Makerindo",
+      "services": "Layanan",
+      "products": "Produk",
+      "projects": "Proyek",
+      "articles": "Artikel"
+    }
+  },
+  "floating": {
+    "enableDarkMode": "Aktifkan mode gelap",
+    "enableLightMode": "Aktifkan mode terang",
+    "whatsApp": "Hubungi Makerindo melalui WhatsApp",
+    "backToTop": "Kembali ke atas"
+  }
+}

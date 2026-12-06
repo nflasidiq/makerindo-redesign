@@ -1,0 +1,226 @@
+{
+  "meta": {
+    "title": "Makerindo",
+    "description": "Makerindo delivers IT solutions for embedded systems, websites, desktop and mobile applications, and the Internet of Things."
+  },
+  "common": {
+    "skipToContent": "Skip to main content",
+    "homeLink": "Makerindo, go to home",
+    "contact": "Contact Us",
+    "whatsApp": "Contact via WhatsApp",
+    "email": "Send an Email"
+  },
+  "header": {
+    "mainNavigation": "Main navigation",
+    "mobileNavigation": "Mobile navigation",
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "projects": "Projects",
+      "products": "Products",
+      "services": "Services",
+      "career": "Careers",
+      "faq": "FAQ",
+      "articles": "Articles"
+    },
+    "download": "Download",
+    "downloads": {
+      "portfolio": "Portfolio",
+      "companyProfile": "Company Profile",
+      "logo": "Logo"
+    },
+    "downloadFilenames": {
+      "portfolio": "Makerindo Project Portfolio.pdf",
+      "companyProfile": "Makerindo Company Profile.pdf",
+      "logo": "Makerindo-Logo.png"
+    },
+    "language": "Choose language",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "hero": {
+    "since": "Since 2019 · Bandung",
+    "titleFirst": "Build Solution",
+    "titleSecond": "Without Exception",
+    "description": "As a leading IT consultancy, Makerindo Prima Solusi specializes in Internet of Things (IoT) solutions, providing comprehensive support for mobile, web, and desktop applications. Our expertise is demonstrated through successful collaborations on numerous international projects.",
+    "servicesButton": "Explore Services",
+    "contactButton": "Contact Us",
+    "segmentsLabel": "Segments served",
+    "segmentsTitle": "Trusted by organizations across multiple sectors",
+    "segments": {
+      "industry": "Industry",
+      "government": "Government",
+      "military": "Military",
+      "education": "Education",
+      "msme": "MSMEs",
+      "agriculture": "Agriculture"
+    },
+    "illustrationLabel": "Makerindo illustration"
+  },
+  "about": {
+    "eyebrow": "About Makerindo",
+    "title": "Build Solution Without Exception",
+    "description": "Makerindo is an IT company focused on research and development (R&D), product development, and system integration. Makerindo was founded in Bandung on June 6, 2019.",
+    "vision": "Vision",
+    "visionText": "To become a professional IT company that delivers the right solutions, excellent service, strong partnerships, and sustainable contributions.",
+    "mission": "Mission",
+    "missions": [
+      "Build the right IT systems to provide solutions, deliver value, and support clients' sustainable business processes.",
+      "Partner with academia through teaching, industry internships, seminars, workshops, curriculum improvements, and bootcamps.",
+      "Build a sustainable education ecosystem."
+    ]
+  },
+  "projects": {
+    "eyebrow": "Projects",
+    "title": "Projects by Segment",
+    "description": "Makerindo project counts for each segment.",
+    "stats": {
+      "projects": "Projects",
+      "clients": "Clients",
+      "partners": "Partners"
+    },
+    "projectUnit": "projects"
+  },
+  "products": {
+    "eyebrow": "Featured Products",
+    "title": "Makerindo Products",
+    "description": "Featured products from Makerindo."
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "Services & Competencies",
+    "description": "Makerindo's core services and competencies.",
+    "coreBusiness": "Core Services",
+    "competenciesTitle": "8 Core Competencies"
+  },
+  "career": {
+    "eyebrow": "Careers",
+    "title": "Grow with Technology",
+    "description": "There are currently no active vacancies. The following three positions are examples of career paths based on Makerindo's competencies, not official job openings.",
+    "examplePosition": "Example Position",
+    "competenciesLabel": "Competencies for {{title}}",
+    "apply": "Apply for This Role",
+    "applyAria": "Ask about career opportunities for the {{title}} role by email",
+    "emailSubject": "Career Inquiry - {{title}}",
+    "quoteTitle": "Quote of the Day",
+    "quoteText": "The only thing worth writing about is the human heart in conflict with itself.",
+    "quoteAuthor": "William Faulkner",
+    "cards": [
+      {
+        "id": "software",
+        "title": "Software Developer",
+        "description": "Develop web, desktop, or mobile application solutions to meet user needs.",
+        "competencies": ["code", "desktop", "mobile"]
+      },
+      {
+        "id": "iot",
+        "title": "IoT & Embedded Systems Engineer",
+        "description": "Design solutions that connect embedded devices with Internet of Things systems.",
+        "competencies": ["iot", "embedded"]
+      },
+      {
+        "id": "product",
+        "title": "Product & UI/UX Designer",
+        "description": "Design digital products with consideration for user needs and business goals.",
+        "competencies": ["design", "product", "optimization"]
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Frequently Asked Questions",
+    "title": "Makerindo FAQs",
+    "description": "As a leading IoT company, we are dedicated to providing comprehensive educational resources and answering frequently asked questions to help our clients.",
+    "items": [
+      {
+        "id": "makerindo",
+        "question": "What is Makerindo?",
+        "answer": "Makerindo is an IT company focused on research and development, product development, and system integration."
+      },
+      {
+        "id": "location",
+        "question": "Where is Makerindo based?",
+        "answer": "Makerindo was founded in Bandung, Indonesia, on June 6, 2019."
+      },
+      {
+        "id": "services",
+        "question": "What services does Makerindo offer?",
+        "answer": "Makerindo provides IT consulting, hardware and software research and development, system integration, and learning partnerships. Its competencies include web, desktop, and mobile programming; IoT; embedded systems; UI/UX and product design; and business optimization."
+      },
+      {
+        "id": "order",
+        "question": "How can I order Makerindo products?",
+        "answer": "Contact Makerindo by email or WhatsApp through the Contact section to ask about a product and its ordering process. Makerindo also lists Toko Makerindo Online among its marketplaces."
+      }
+    ],
+    "contactPrompt": "Still have a question?",
+    "contactButton": "Contact Makerindo"
+  },
+  "articles": {
+    "eyebrow": "Latest Articles",
+    "title": "Technology Insights",
+    "description": "The latest articles from Makerindo.",
+    "filterLabel": "Filter articles by category",
+    "allCategories": "All",
+    "readMore": "Read More",
+    "readMoreAria": "Read more: {{title}}",
+    "artworkAria": "Article illustration: {{category}}"
+  },
+  "articleModal": {
+    "close": "Close article"
+  },
+  "contact": {
+    "eyebrow": "Contact Makerindo",
+    "title": "Have a product idea? Build it with Makerindo",
+    "whatsAppButton": "Contact via WhatsApp",
+    "emailButton": "Send an Email",
+    "formEyebrow": "Contact Form",
+    "formTitle": "Tell us what you need",
+    "formDescription": "Fill in this form to prepare a message in your email application.",
+    "name": "Name",
+    "email": "Email",
+    "company": "Company",
+    "optional": "(optional)",
+    "need": "Type of Inquiry",
+    "needPlaceholder": "Choose an inquiry type",
+    "needs": {
+      "consultant": "IT Consultant",
+      "developer": "IT Developer",
+      "learning": "Learning Partner",
+      "other": "Other"
+    },
+    "message": "Message",
+    "emailNote": "This button opens your email application. Your message will not be sent until you send it from that application.",
+    "submit": "Continue to Email",
+    "emailSubject": "Inquiry: {{need}} - {{name}}",
+    "emailCompany": "Company",
+    "companyMissing": "Not provided",
+    "emailNeed": "Inquiry Type",
+    "emailMessage": "Message",
+    "contactInfo": "Contact Information",
+    "address": "Address",
+    "website": "Website",
+    "media": "Media and Marketplace",
+    "mediaText": "LinkedIn: Makerindo Prima Solusi · Instagram: @makerdotindo · YouTube: Makerindo",
+    "mapTitle": "Map to Makerindo in Cipagalo, Bojongsoang, Bandung Regency"
+  },
+  "footer": {
+    "services": "Services",
+    "links": "Links",
+    "contact": "Contact",
+    "tagline": "Build Solution Without Exception",
+    "companyDescription": "Makerindo is an IT company focused on research and development, product development, and system integration. Makerindo was founded in Bandung on June 6, 2019.",
+    "linksList": {
+      "about": "About Makerindo",
+      "services": "Services",
+      "products": "Products",
+      "projects": "Projects",
+      "articles": "Articles"
+    }
+  },
+  "floating": {
+    "enableDarkMode": "Enable dark mode",
+    "enableLightMode": "Enable light mode",
+    "whatsApp": "Contact Makerindo via WhatsApp",
+    "backToTop": "Back to top"
+  }
+}

@@ -1,0 +1,10 @@
+[
+  { "label": "Militer", "count": 11 },
+  { "label": "Industri", "count": 47 },
+  { "label": "Pemerintah", "count": 11 },
+  { "label": "UMKM", "count": 4 },
+  { "label": "Pendidikan", "count": 12 },
+  { "label": "Pertanian", "count": 16 },
+  { "label": "Lingkungan & Mitigasi", "count": 3 },
+  { "label": "Peradaban", "count": 2 }
+]
