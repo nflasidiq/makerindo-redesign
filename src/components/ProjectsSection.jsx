@@ -1,22 +1,27 @@
-import projects from "../data/projects.json";
+import { useTranslation } from "react-i18next";
+import useLocalizedData from "../hooks/useLocalizedData.js";
 import SectionHeading from "./ui/SectionHeading.jsx";
 
 function ProjectsSection() {
+  const { t } = useTranslation();
+  const { projects } = useLocalizedData();
+  const stats = [
+    { value: "81+", label: t("projects.stats.projects") },
+    { value: "63+", label: t("projects.stats.clients") },
+    { value: "9+", label: t("projects.stats.partners") },
+  ];
+
   return (
     <section id="proyek" className="bg-white py-16 md:py-12">
       <div className="mx-auto max-w-7xl px-4 md:px-6">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
           <SectionHeading
-            eyebrow="Proyek"
-            title="Proyek berdasarkan segmen"
-            description="Jumlah project Makerindo untuk setiap segmen."
+            eyebrow={t("projects.eyebrow")}
+            title={t("projects.title")}
+            description={t("projects.description")}
           />
           <div className="mx-auto grid w-full max-w-md grid-cols-3 gap-4 border-t border-border pt-6 text-center lg:mx-0 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
-            {[
-              { value: "81+", label: "Project" },
-              { value: "63+", label: "Client" },
-              { value: "9+", label: "Partner" },
-            ].map((stat) => (
+            {stats.map((stat) => (
               <div key={stat.label}>
                 <p className="font-heading text-2xl font-extrabold tracking-tight text-navy">
                   {stat.value}
@@ -40,7 +45,7 @@ function ProjectsSection() {
               <p className="shrink-0 font-heading text-2xl font-extrabold text-blue">
                 {project.count}
                 <span className="ml-1 text-xs font-semibold text-muted">
-                  project
+                  {t("projects.projectUnit")}
                 </span>
               </p>
             </li>

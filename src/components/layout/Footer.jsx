@@ -1,22 +1,20 @@
 import { ArrowUpRight, CircuitBoard, Mail, MapPin, Phone } from "lucide-react";
+import { useTranslation } from "react-i18next";
+import useLocalizedData from "../../hooks/useLocalizedData.js";
 
 const footerLinks = [
-  { label: "Tentang Makerindo", href: "#tentang" },
-  { label: "Layanan", href: "#layanan" },
-  { label: "Produk", href: "#produk" },
-  { label: "Proyek", href: "#proyek" },
-  { label: "Artikel", href: "#artikel" },
-];
-
-const serviceLinks = [
-  "Web Programming",
-  "Desktop Programming",
-  "Mobile Programming",
-  "Internet of Things",
-  "Embedded System",
+  { key: "about", href: "#tentang" },
+  { key: "services", href: "#layanan" },
+  { key: "products", href: "#produk" },
+  { key: "projects", href: "#proyek" },
+  { key: "articles", href: "#artikel" },
 ];
 
 function Footer() {
+  const { t } = useTranslation();
+  const { services } = useLocalizedData();
+  const serviceLinks = services.competencies.slice(0, 5);
+
   return (
     <footer className="bg-navy text-white">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 md:grid-cols-2 md:px-6 lg:grid-cols-4 lg:gap-8 lg:py-16">
@@ -30,25 +28,25 @@ function Footer() {
             </span>
           </a>
           <p className="mt-5 max-w-xs font-heading text-sm font-semibold text-white">
-            Build Solution Without Exception
+            {t("footer.tagline")}
           </p>
           <p className="mt-3 max-w-xs text-sm leading-7 text-white/65">
-            Makerindo adalah perusahaan IT yang berfokus pada R&amp;D,
-            pengembangan dan produk, integrasi sistem. Makerindo didirikan pada
-            6 Juni 2019 di Bandung.
+            {t("footer.companyDescription")}
           </p>
         </div>
 
         <div>
-          <h2 className="font-heading text-sm font-bold">Layanan</h2>
+          <h2 className="font-heading text-sm font-bold">
+            {t("footer.services")}
+          </h2>
           <ul className="mt-4 space-y-3">
             {serviceLinks.map((service) => (
-              <li key={service}>
+              <li key={service.icon}>
                 <a
                   href="#layanan"
                   className="text-sm text-white/65 transition hover:text-teal"
                 >
-                  {service}
+                  {service.title}
                 </a>
               </li>
             ))}
@@ -56,15 +54,17 @@ function Footer() {
         </div>
 
         <div>
-          <h2 className="font-heading text-sm font-bold">Tautan</h2>
+          <h2 className="font-heading text-sm font-bold">
+            {t("footer.links")}
+          </h2>
           <ul className="mt-4 space-y-3">
             {footerLinks.map((link) => (
-              <li key={link.label}>
+              <li key={link.key}>
                 <a
                   href={link.href}
                   className="inline-flex items-center gap-1 text-sm text-white/65 transition hover:text-teal"
                 >
-                  {link.label}
+                  {t(`footer.linksList.${link.key}`)}
                   <ArrowUpRight size={13} aria-hidden="true" />
                 </a>
               </li>
@@ -73,7 +73,9 @@ function Footer() {
         </div>
 
         <div>
-          <h2 className="font-heading text-sm font-bold">Kontak</h2>
+          <h2 className="font-heading text-sm font-bold">
+            {t("footer.contact")}
+          </h2>
           <ul className="mt-4 space-y-3 text-sm leading-6 text-white/65">
             <li className="flex gap-3">
               <MapPin

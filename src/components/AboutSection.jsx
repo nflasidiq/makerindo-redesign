@@ -1,28 +1,24 @@
 import { BookOpen, Building2 } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import SectionHeading from "./ui/SectionHeading.jsx";
 
-const missions = [
-  "Membangun sistem IT yang tepat untuk menjadi solusi, memberikan manfaat dan mendukung proses bisnis klien yang berkelanjutan.",
-  "Menjadi mitra akademisi melalui kegiatan pengajaran, magang industri, seminar, workshop, perbaikan kurikulum, dan bootcamp.",
-  "Membangun ekosistem pendidikan yang berkelanjutan.",
-];
-
 function AboutSection() {
+  const { t } = useTranslation();
+  const missions = t("about.missions", { returnObjects: true });
+
   return (
     <section id="tentang" className="bg-white py-16 md:py-12">
       <div className="mx-auto max-w-7xl px-4 md:px-6">
         <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-5">
             <SectionHeading
-              eyebrow="Tentang Makerindo"
-              title="Build Solution Without Exception"
+              eyebrow={t("about.eyebrow")}
+              title={t("about.title")}
             />
           </div>
           <div className="lg:col-span-7">
             <p className="text-lg leading-8 text-body">
-              Makerindo adalah perusahaan IT yang berfokus pada R&amp;D,
-              pengembangan produk, dan integrasi sistem. Makerindo didirikan
-              pada 6 Juni 2019 di Bandung.
+              {t("about.description")}
             </p>
           </div>
         </div>
@@ -33,12 +29,10 @@ function AboutSection() {
               <Building2 size={23} strokeWidth={1.8} aria-hidden="true" />
             </div>
             <h3 className="mt-6 font-heading text-2xl font-extrabold text-navy">
-              Visi
+              {t("about.vision")}
             </h3>
             <p className="mt-4 text-base leading-7 text-body">
-              Menjadi perusahaan IT profesional yang mampu memberikan solusi
-              tepat, pelayanan prima, kemitraan kuat dan kontribusi
-              berkelanjutan.
+              {t("about.visionText")}
             </p>
           </article>
 
@@ -47,7 +41,7 @@ function AboutSection() {
               <BookOpen size={23} strokeWidth={1.8} aria-hidden="true" />
             </div>
             <h3 className="mt-6 font-heading text-2xl font-extrabold text-navy">
-              Misi
+              {t("about.mission")}
             </h3>
             <ul className="mt-4 space-y-4">
               {missions.map((mission, index) => (

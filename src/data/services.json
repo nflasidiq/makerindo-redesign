@@ -2,24 +2,24 @@
   "coreBusiness": [
     {
       "title": "Konsultan IT Solutif",
-      "eyebrow": "IT Consultant",
+      "eyebrow": "Konsultasi IT",
       "description": "Memberikan layanan konsultasi dalam menyelesaikan masalah berbasis IT.",
       "icon": "consultant"
     },
     {
-      "title": "Research & Development Terintegrasi",
+      "title": "Riset dan Pengembangan Terpadu",
       "eyebrow": "R&D Terpadu",
       "description": "Memberikan layanan penelitian dan pengembangan (R&D) terpadu dalam menghasilkan draft solusi pembuatan dan pengembangan produk.",
       "icon": "research"
     },
     {
-      "title": "Developer Hardware & Software",
-      "eyebrow": "IT Developer",
+      "title": "Pengembangan Perangkat Keras & Lunak",
+      "eyebrow": "Pengembangan IT",
       "description": "Memberikan layanan solusi pembuatan dan pengembangan produk.",
       "icon": "developer"
     },
     {
-      "title": "Learning Partner",
+      "title": "Mitra Pembelajaran",
       "eyebrow": "Mitra Akademisi",
       "description": "Menjadi mitra akademisi melalui pengajaran, magang industri, seminar, workshop, dll.",
       "icon": "learning"
@@ -27,15 +27,15 @@
   ],
   "competencies": [
     {
-      "title": "Web Programming",
+      "title": "Pemrograman Web",
       "icon": "code"
     },
     {
-      "title": "Desktop Programming",
+      "title": "Pemrograman Desktop",
       "icon": "desktop"
     },
     {
-      "title": "Mobile Programming",
+      "title": "Pemrograman Mobile",
       "icon": "mobile"
     },
     {
@@ -43,19 +43,19 @@
       "icon": "iot"
     },
     {
-      "title": "Embedded System",
+      "title": "Sistem Tertanam",
       "icon": "embedded"
     },
     {
-      "title": "UI/UX Design",
+      "title": "Desain UI/UX",
       "icon": "design"
     },
     {
-      "title": "Product Design",
+      "title": "Desain Produk",
       "icon": "product"
     },
     {
-      "title": "Business Optimization",
+      "title": "Optimasi Bisnis",
       "icon": "optimization"
     }
   ]

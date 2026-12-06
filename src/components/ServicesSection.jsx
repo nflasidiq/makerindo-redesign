@@ -14,7 +14,8 @@ import {
   Smartphone,
   BrainCircuit,
 } from "lucide-react";
-import services from "../data/services.json";
+import { useTranslation } from "react-i18next";
+import useLocalizedData from "../hooks/useLocalizedData.js";
 import SectionHeading from "./ui/SectionHeading.jsx";
 
 const businessIcons = {
@@ -43,18 +44,21 @@ const processIcons = {
 };
 
 function ServicesSection() {
+  const { t } = useTranslation();
+  const { services } = useLocalizedData();
+
   return (
     <section id="layanan" className="bg-background-light py-16 md:py-12">
       <div className="mx-auto max-w-7xl px-4 md:px-6">
         <SectionHeading
-          eyebrow="Layanan"
-          title="Layanan & Kompetensi"
-          description="Core Business dan kompetensi utama Makerindo."
+          eyebrow={t("services.eyebrow")}
+          title={t("services.title")}
+          description={t("services.description")}
         />
         <div className="mt-10 grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:items-start">
           <div>
             <h3 className="font-heading text-xl font-bold text-navy">
-              Core Business
+              {t("services.coreBusiness")}
             </h3>
             <div className="mt-5 grid gap-5">
               {services.coreBusiness.map((business, index) => {
@@ -92,7 +96,7 @@ function ServicesSection() {
             className="border-t border-border pt-8 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0"
           >
             <h3 className="font-heading text-xl font-bold text-navy">
-              8 Kompetensi Utama
+              {t("services.competenciesTitle")}
             </h3>
             <div className="mt-6 grid gap-4 sm:grid-cols-2">
               {services.competencies.map((service) => {

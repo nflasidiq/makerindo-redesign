@@ -1,5 +1,6 @@
 import { CircuitBoard, Package, Sprout } from "lucide-react";
-import products from "../data/products.json";
+import { useTranslation } from "react-i18next";
+import useLocalizedData from "../hooks/useLocalizedData.js";
 import SectionHeading from "./ui/SectionHeading.jsx";
 
 const productIcons = {
@@ -9,14 +10,17 @@ const productIcons = {
 };
 
 function ProductsSection() {
+  const { t } = useTranslation();
+  const { products } = useLocalizedData();
+
   return (
     <section id="produk" className="bg-background-light py-16 md:py-12">
       <div className="mx-auto max-w-7xl px-4 md:px-6">
         <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
           <SectionHeading
-            eyebrow="Produk Unggulan"
-            title="Produk Makerindo"
-            description="Produk unggulan Makerindo."
+            eyebrow={t("products.eyebrow")}
+            title={t("products.title")}
+            description={t("products.description")}
           />
         </div>
         <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">

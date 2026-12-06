@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { useTranslation } from "react-i18next";
 import {
   BrainCircuit,
   BookOpen,
@@ -8,43 +9,39 @@ import {
   GraduationCap,
   LayoutGrid,
 } from "lucide-react";
-import articles from "../data/articles.json";
+import useLocalizedData from "../hooks/useLocalizedData.js";
 import ArticleModal from "./ui/ArticleModal.jsx";
 import SectionHeading from "./ui/SectionHeading.jsx";
 import formatArticleDate from "../utils/formatArticleDate.js";
 
 const articleVisuals = {
-  Manufaktur: { icon: Factory, style: "bg-blue/5 text-blue" },
-  "Digitalisasi Pendidikan": {
+  1: { icon: Factory, style: "bg-blue/5 text-blue" },
+  2: {
     icon: GraduationCap,
     style: "bg-teal/10 text-navy",
   },
-  "Human-Centered Engineering": {
+  3: {
     icon: Building2,
     style: "bg-navy/5 text-blue",
   },
-  "Virtual Reality": { icon: LayoutGrid, style: "bg-blue/10 text-navy" },
-  "Teknologi Chip": { icon: Cpu, style: "bg-teal/5 text-blue" },
-  "Artificial Intelligence": {
+  4: { icon: LayoutGrid, style: "bg-blue/10 text-navy" },
+  5: { icon: Cpu, style: "bg-teal/5 text-blue" },
+  6: {
     icon: BrainCircuit,
     style: "bg-orange/10 text-navy",
   },
 };
 
-const articleCategories = [
-  "Semua",
-  ...new Set(articles.map((article) => article.category)),
-];
-
 function ArticleArtwork({ article }) {
-  const visual = articleVisuals[article.category];
+  const { t } = useTranslation();
+  const visual = articleVisuals[article.id];
   const Icon = visual.icon;
 
   return (
     <div
       className={`relative flex aspect-[16/9] items-center justify-center overflow-hidden ${visual.style}`}
       role="img"
-      aria-label={`Ilustrasi artikel: ${article.category}`}
+      aria-label={t("articles.artworkAria", { category: article.category })}
     >
       <div className="absolute -right-7 -top-10 h-40 w-40 rounded-full border border-current/10" />
       <div className="absolute -bottom-16 -left-8 h-44 w-44 rounded-full border border-current/10" />
@@ -62,25 +59,38 @@ function ArticleArtwork({ article }) {
 }
 
 function ArticlesSection() {
-  const [activeCategory, setActiveCategory] = useState("Semua");
-  const [selectedArticle, setSelectedArticle] = useState(null);
+  const { i18n, t } = useTranslation();
+  const { articles } = useLocalizedData();
+  const [activeCategory, setActiveCategory] = useState(t("articles.allCategories"));
+  const [selectedArticleId, setSelectedArticleId] = useState(null);
+  const selectedArticle =
+    articles.find((article) => article.id === selectedArticleId) ?? null;
+  const allCategoriesLabel = t("articles.allCategories");
+  const articleCategories = [
+    allCategoriesLabel,
+    ...new Set(articles.map((article) => article.category)),
+  ];
   const filteredArticles =
-    activeCategory === "Semua"
+    activeCategory === allCategoriesLabel
       ? articles
       : articles.filter((article) => article.category === activeCategory);
+
+  useEffect(() => {
+    setActiveCategory(allCategoriesLabel);
+  }, [allCategoriesLabel, i18n.resolvedLanguage]);
 
   return (
     <section id="artikel" className="bg-white py-16 md:py-12">
       <div className="mx-auto max-w-7xl px-4 md:px-6">
         <SectionHeading
-          eyebrow="Artikel Terbaru"
-          title="Wawasan teknologi"
-          description="Artikel terbaru Makerindo."
+          eyebrow={t("articles.eyebrow")}
+          title={t("articles.title")}
+          description={t("articles.description")}
         />
         <div
           className="mt-8 flex flex-wrap gap-2"
           role="group"
-          aria-label="Filter kategori artikel"
+          aria-label={t("articles.filterLabel")}
         >
           {articleCategories.map((category) => (
             <button
@@ -114,7 +124,7 @@ function ArticlesSection() {
                     dateTime={article.date}
                     className="font-mono text-[10px] font-medium text-muted"
                   >
-                    {formatArticleDate(article.date)}
+                    {formatArticleDate(article.date, i18n.resolvedLanguage)}
                   </time>
                 </div>
                 <h3 className="mt-4 font-heading text-lg font-bold leading-snug text-navy">
@@ -125,11 +135,13 @@ function ArticlesSection() {
                 </p>
                 <button
                   type="button"
-                  onClick={() => setSelectedArticle(article)}
+                  onClick={() => setSelectedArticleId(article.id)}
                   className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-blue transition hover:text-navy"
-                  aria-label={`Baca selengkapnya: ${article.title}`}
+                  aria-label={t("articles.readMoreAria", {
+                    title: article.title,
+                  })}
                 >
-                  Baca Selengkapnya
+                  {t("articles.readMore")}
                   <BookOpen size={15} aria-hidden="true" />
                 </button>
               </div>
@@ -139,7 +151,7 @@ function ArticlesSection() {
       </div>
       <ArticleModal
         article={selectedArticle}
-        onClose={() => setSelectedArticle(null)}
+        onClose={() => setSelectedArticleId(null)}
       />
     </section>
   );

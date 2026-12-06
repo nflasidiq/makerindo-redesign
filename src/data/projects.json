@@ -1,10 +1,10 @@
 [
-  { "label": "Military", "count": 11 },
-  { "label": "Industry", "count": 47 },
-  { "label": "Government", "count": 11 },
+  { "label": "Militer", "count": 11 },
+  { "label": "Industri", "count": 47 },
+  { "label": "Pemerintah", "count": 11 },
   { "label": "UMKM", "count": 4 },
-  { "label": "Education", "count": 12 },
-  { "label": "Agriculture", "count": 16 },
-  { "label": "Environment & Mitigation", "count": 3 },
-  { "label": "Civilization", "count": 2 }
+  { "label": "Pendidikan", "count": 12 },
+  { "label": "Pertanian", "count": 16 },
+  { "label": "Lingkungan & Mitigasi", "count": 3 },
+  { "label": "Peradaban", "count": 2 }
 ]

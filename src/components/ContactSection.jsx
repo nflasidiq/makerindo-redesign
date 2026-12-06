@@ -1,7 +1,10 @@
 import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import SectionHeading from "./ui/SectionHeading.jsx";
 
 function ContactSection() {
+  const { t } = useTranslation();
+
   return (
     <section id="kontak" className="bg-background-light py-16 md:py-12">
       <div className="mx-auto max-w-7xl px-4 md:px-6">
@@ -11,10 +14,10 @@ function ContactSection() {
           <div className="relative flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
             <div className="max-w-2xl">
               <p className="mb-3 font-mono text-xs font-semibold uppercase tracking-[0.16em] text-teal">
-                Hubungi Makerindo
+                {t("contact.eyebrow")}
               </p>
               <h2 className="font-heading text-2xl font-extrabold leading-tight tracking-[-0.035em] text-white sm:text-3xl">
-                Punya ide produk? Bangun bersama Makerindo
+                {t("contact.title")}
               </h2>
             </div>
             <div className="flex flex-col gap-3 sm:flex-row">
@@ -22,14 +25,14 @@ function ContactSection() {
                 href="https://wa.me/628111516865286"
                 className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-teal px-6 py-3 text-sm font-semibold text-navy transition hover:brightness-95"
               >
-                Hubungi via WhatsApp
+                {t("contact.whatsAppButton")}
                 <ArrowUpRight size={17} aria-hidden="true" />
               </a>
               <a
                 href="mailto:makerdotindo@gmail.com"
                 className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-white/20 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
               >
-                Kirim Email
+                {t("contact.emailButton")}
                 <ArrowRight size={17} aria-hidden="true" />
               </a>
             </div>
@@ -39,9 +42,9 @@ function ContactSection() {
         <div className="mt-8 grid gap-6 lg:grid-cols-2">
           <div className="rounded-2xl border border-border bg-white p-6 shadow-card sm:p-8">
             <SectionHeading
-              eyebrow="Form Kontak"
-              title="Ceritakan kebutuhan Anda"
-              description="Isi formulir berikut untuk menyiapkan pesan melalui email."
+              eyebrow={t("contact.formEyebrow")}
+              title={t("contact.formTitle")}
+              description={t("contact.formDescription")}
             />
             <form
               className="mt-7 space-y-5"
@@ -50,17 +53,18 @@ function ContactSection() {
                 const formData = new FormData(event.currentTarget);
                 const name = formData.get("name");
                 const email = formData.get("email");
-                const company = formData.get("company") || "-";
+                const company =
+                  formData.get("company") || t("contact.companyMissing");
                 const need = formData.get("need");
                 const message = formData.get("message");
-                const subject = `Kebutuhan ${need} - ${name}`;
+                const subject = t("contact.emailSubject", { need, name });
                 const body = [
-                  `Nama: ${name}`,
-                  `Email: ${email}`,
-                  `Perusahaan: ${company}`,
-                  `Jenis Kebutuhan: ${need}`,
+                  `${t("contact.name")}: ${name}`,
+                  `${t("contact.email")}: ${email}`,
+                  `${t("contact.emailCompany")}: ${company}`,
+                  `${t("contact.emailNeed")}: ${need}`,
                   "",
-                  "Pesan:",
+                  `${t("contact.emailMessage")}:`,
                   message,
                 ].join("\n");
 
@@ -72,7 +76,7 @@ function ContactSection() {
                   htmlFor="contact-name"
                   className="mb-2 block text-sm font-semibold text-navy"
                 >
-                  Nama
+                  {t("contact.name")}
                 </label>
                 <input
                   id="contact-name"
@@ -88,7 +92,7 @@ function ContactSection() {
                   htmlFor="contact-email"
                   className="mb-2 block text-sm font-semibold text-navy"
                 >
-                  Email
+                  {t("contact.email")}
                 </label>
                 <input
                   id="contact-email"
@@ -104,8 +108,10 @@ function ContactSection() {
                   htmlFor="contact-company"
                   className="mb-2 block text-sm font-semibold text-navy"
                 >
-                  Perusahaan{" "}
-                  <span className="font-normal text-muted">(opsional)</span>
+                  {t("contact.company")}{" "}
+                  <span className="font-normal text-muted">
+                    {t("contact.optional")}
+                  </span>
                 </label>
                 <input
                   id="contact-company"
@@ -120,7 +126,7 @@ function ContactSection() {
                   htmlFor="contact-need"
                   className="mb-2 block text-sm font-semibold text-navy"
                 >
-                  Jenis Kebutuhan
+                  {t("contact.need")}
                 </label>
                 <select
                   id="contact-need"
@@ -130,12 +136,12 @@ function ContactSection() {
                   className="min-h-12 w-full rounded-xl border border-border bg-white px-4 text-sm text-navy outline-none transition focus:border-blue focus:ring-2 focus:ring-blue/10"
                 >
                   <option value="" disabled>
-                    Pilih jenis kebutuhan
+                    {t("contact.needPlaceholder")}
                   </option>
-                  <option>IT Consultant</option>
-                  <option>IT Developer</option>
-                  <option>Learning Partner</option>
-                  <option>Lainnya</option>
+                  <option>{t("contact.needs.consultant")}</option>
+                  <option>{t("contact.needs.developer")}</option>
+                  <option>{t("contact.needs.learning")}</option>
+                  <option>{t("contact.needs.other")}</option>
                 </select>
               </div>
               <div>
@@ -143,7 +149,7 @@ function ContactSection() {
                   htmlFor="contact-message"
                   className="mb-2 block text-sm font-semibold text-navy"
                 >
-                  Pesan
+                  {t("contact.message")}
                 </label>
                 <textarea
                   id="contact-message"
@@ -155,14 +161,13 @@ function ContactSection() {
                 />
               </div>
               <p className="text-xs leading-5 text-muted">
-                Tombol ini membuka aplikasi email Anda. Pesan belum terkirim
-                sampai Anda mengirimkannya dari aplikasi tersebut.
+                {t("contact.emailNote")}
               </p>
               <button
                 type="submit"
                 className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-navy px-6 py-3 text-sm font-semibold text-white transition hover:bg-blue sm:w-auto"
               >
-                Lanjutkan ke email
+                {t("contact.submit")}
                 <ArrowUpRight size={16} aria-hidden="true" />
               </button>
             </form>
@@ -170,18 +175,22 @@ function ContactSection() {
 
           <aside className="rounded-2xl border border-border bg-white p-6 shadow-card sm:p-8">
             <h3 className="font-heading text-xl font-bold text-navy">
-              Informasi Kontak
+              {t("contact.contactInfo")}
             </h3>
             <div className="mt-6 space-y-5 text-sm leading-6">
               <div>
-                <h4 className="font-semibold text-navy">Alamat</h4>
+                <h4 className="font-semibold text-navy">
+                  {t("contact.address")}
+                </h4>
                 <address className="mt-1 not-italic text-body">
                   Pesona Ciganitri Blk. A39 Cipagalo, Bojongsoang, Kabupaten
                   Bandung
                 </address>
               </div>
               <div>
-                <h4 className="font-semibold text-navy">Email</h4>
+                <h4 className="font-semibold text-navy">
+                  {t("contact.email")}
+                </h4>
                 <a
                   href="mailto:makerdotindo@gmail.com"
                   className="mt-1 inline-block text-blue hover:underline"
@@ -199,7 +208,9 @@ function ContactSection() {
                 </a>
               </div>
               <div>
-                <h4 className="font-semibold text-navy">Website</h4>
+                <h4 className="font-semibold text-navy">
+                  {t("contact.website")}
+                </h4>
                 <a
                   href="https://www.makerindo.co.id/"
                   target="_blank"
@@ -211,16 +222,15 @@ function ContactSection() {
               </div>
               <div>
                 <h4 className="font-semibold text-navy">
-                  Media dan Marketplace
+                  {t("contact.media")}
                 </h4>
                 <p className="mt-1 text-body">
-                  LinkedIn: Makerindo Prima Solusi · Instagram: @makerdotindo ·
-                  YouTube: Makerindo
+                  {t("contact.mediaText")}
                 </p>
               </div>
             </div>
             <iframe
-              title="Peta Makerindo di Cipagalo, Bojongsoang, Kabupaten Bandung"
+              title={t("contact.mapTitle")}
               src="https://www.google.com/maps?q=Pesona+Ciganitri+Blk.+A39+Cipagalo,+Bojongsoang,+Kabupaten+Bandung&output=embed"
               className="mt-7 h-56 w-full rounded-xl border-0"
               loading="lazy"

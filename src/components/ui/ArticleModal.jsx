@@ -1,8 +1,10 @@
 import { useEffect, useRef } from 'react'
 import { X } from 'lucide-react'
+import { useTranslation } from 'react-i18next'
 import formatArticleDate from '../../utils/formatArticleDate.js'
 
 function ArticleModal({ article, onClose }) {
+  const { i18n, t } = useTranslation()
   const dialogRef = useRef(null)
 
   useEffect(() => {
@@ -54,7 +56,7 @@ function ArticleModal({ article, onClose }) {
                   dateTime={article.date}
                   className="font-mono text-[10px] font-medium text-muted"
                 >
-                  {formatArticleDate(article.date)}
+                  {formatArticleDate(article.date, i18n.resolvedLanguage)}
                 </time>
                 <span className="font-mono text-[10px] font-medium text-muted">
                   {article.author}
@@ -70,7 +72,7 @@ function ArticleModal({ article, onClose }) {
             <button
               type="button"
               onClick={closeDialog}
-              aria-label="Tutup artikel"
+              aria-label={t('articleModal.close')}
               autoFocus
               className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-border text-navy transition hover:bg-background-light focus:outline-none focus:ring-4 focus:ring-teal/20"
             >

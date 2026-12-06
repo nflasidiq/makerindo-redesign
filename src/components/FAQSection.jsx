@@ -1,44 +1,21 @@
 import { useState } from "react";
 import { ArrowUpRight, ChevronDown } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import SectionHeading from "./ui/SectionHeading.jsx";
-
-const faqItems = [
-  {
-    id: "makerindo",
-    question: "What is Makerindo?",
-    answer:
-      "Makerindo is an IT company focused on research and development, product development, and system integration.",
-  },
-  {
-    id: "location",
-    question: "Where is Makerindo based?",
-    answer: "Makerindo was founded in Bandung, Indonesia, on June 6, 2019.",
-  },
-  {
-    id: "services",
-    question: "What services does Makerindo offer?",
-    answer:
-      "Makerindo provides IT consulting, hardware and software research and development, system integration, and learning partnerships. Its competencies include web, desktop, and mobile programming; IoT; embedded systems; UI/UX and product design; and business optimization.",
-  },
-  {
-    id: "order",
-    question: "How can I order Makerindo products?",
-    answer:
-      "Contact Makerindo by email or WhatsApp through the Contact section to ask about a product and its ordering process. Makerindo also lists Toko Makerindo Online among its marketplaces.",
-  },
-];
 
 function FAQSection() {
   const [openQuestion, setOpenQuestion] = useState(null);
+  const { t } = useTranslation();
+  const faqItems = t("faq.items", { returnObjects: true });
 
   return (
     <section id="faq" className="bg-background-light py-16 md:py-12">
       <div className="mx-auto max-w-7xl px-4 md:px-6">
         <div className="grid gap-8 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-start lg:gap-12">
           <SectionHeading
-            eyebrow="Frequently Asked Questions"
-            title="Makerindo FAQs"
-            description="As a leading IoT Company, we are dedicated to providing comprehensive educational resources and answering frequently asked questions to help our clients."
+            eyebrow={t("faq.eyebrow")}
+            title={t("faq.title")}
+            description={t("faq.description")}
           />
           <div className="space-y-3">
             {faqItems.map((item) => {
@@ -92,13 +69,13 @@ function FAQSection() {
         </div>
         <div className="mt-10 flex flex-col gap-4 rounded-2xl border border-border bg-white p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
           <p className="font-heading text-lg font-bold text-navy">
-            Still have a question?
+            {t("faq.contactPrompt")}
           </p>
           <a
             href="#kontak"
             className="inline-flex min-h-11 items-center justify-center gap-2 self-start rounded-full bg-navy px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue sm:self-auto"
           >
-            Contact Makerindo
+            {t("faq.contactButton")}
             <ArrowUpRight size={16} aria-hidden="true" />
           </a>
         </div>
