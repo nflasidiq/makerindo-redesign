@@ -1,19 +1,25 @@
 {
   "coreBusiness": [
     {
-      "title": "IT Consultant",
-      "eyebrow": "Konsultasi Solutif",
+      "title": "Konsultan IT Solutif",
+      "eyebrow": "IT Consultant",
       "description": "Memberikan layanan konsultasi dalam menyelesaikan masalah berbasis IT.",
       "icon": "consultant"
     },
     {
-      "title": "IT Developer (Hardware & Software)",
+      "title": "Research & Development Terintegrasi",
       "eyebrow": "R&D Terpadu",
       "description": "Memberikan layanan penelitian dan pengembangan (R&D) terpadu dalam menghasilkan draft solusi pembuatan dan pengembangan produk.",
+      "icon": "research"
+    },
+    {
+      "title": "Developer Hardware & Software",
+      "eyebrow": "IT Developer",
+      "description": "Memberikan layanan solusi pembuatan dan pengembangan produk.",
       "icon": "developer"
     },
     {
-      "title": "Learning Partner",
+      "title": "Learning Partner untuk Dunia Pendidikan",
       "eyebrow": "Mitra Akademisi",
       "description": "Menjadi mitra akademisi melalui pengajaran, magang industri, seminar, workshop, dll.",
       "icon": "learning"
@@ -33,7 +39,7 @@
       "icon": "mobile"
     },
     {
-      "title": "Internet of Things",
+      "title": "Internet of Things (IoT)",
       "icon": "iot"
     },
     {
@@ -41,7 +47,7 @@
       "icon": "embedded"
     },
     {
-      "title": "Design UI/UX",
+      "title": "UI/UX Design",
       "icon": "design"
     },
     {
@@ -52,11 +58,5 @@
       "title": "Business Optimization",
       "icon": "optimization"
     }
-  ],
-  "process": [
-    { "title": "Konsultasi", "icon": "consultation" },
-    { "title": "R&D / Draft Solusi", "icon": "research" },
-    { "title": "Development", "icon": "development" },
-    { "title": "Testing & Serah Terima", "icon": "handover" }
   ]
 }

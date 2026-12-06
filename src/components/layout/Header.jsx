@@ -1,22 +1,22 @@
-import { useState } from 'react'
-import { ArrowUpRight, CircuitBoard, Menu, X } from 'lucide-react'
+import { useState } from "react";
+import { ArrowUpRight, CircuitBoard, Menu, X } from "lucide-react";
 
 const navigation = [
-  { label: 'Beranda', href: '#beranda' },
-  { label: 'Tentang', href: '#tentang' },
-  { label: 'Proyek', href: '#proyek' },
-  { label: 'Produk', href: '#produk' },
-  { label: 'Layanan', href: '#layanan' },
-  { label: "Karir", href: '#karir' },
-  { label: 'FAQ', href: '#faq' },
-  { label: 'Artikel', href: '#artikel' },
-]
+  { label: "Beranda", href: "#beranda" },
+  { label: "Tentang", href: "#tentang" },
+  { label: "Proyek", href: "#proyek" },
+  { label: "Produk", href: "#produk" },
+  { label: "Layanan", href: "#layanan" },
+  { label: "Karir", href: "#karir" },
+  { label: "FAQ", href: "#faq" },
+  { label: "Artikel", href: "#artikel" },
+];
 
 function Header() {
-  const [menuOpen, setMenuOpen] = useState(false)
+  const [menuOpen, setMenuOpen] = useState(false);
 
   function closeMenu() {
-    setMenuOpen(false)
+    setMenuOpen(false);
   }
 
   return (
@@ -36,7 +36,10 @@ function Header() {
           </span>
         </a>
 
-        <nav className="hidden items-center gap-7 lg:flex" aria-label="Navigasi utama">
+        <nav
+          className="hidden items-center gap-7 lg:flex"
+          aria-label="Navigasi utama"
+        >
           {navigation.map((item) => (
             <a
               key={item.label}
@@ -59,7 +62,7 @@ function Header() {
         <button
           type="button"
           className="flex h-11 w-11 items-center justify-center rounded-full border border-border text-navy transition hover:bg-background-light lg:hidden"
-          aria-label={menuOpen ? 'Tutup menu' : 'Buka menu'}
+          aria-label={menuOpen ? "Tutup menu" : "Buka menu"}
           aria-expanded={menuOpen}
           aria-controls="mobile-navigation"
           onClick={() => setMenuOpen((isOpen) => !isOpen)}
@@ -97,7 +100,7 @@ function Header() {
         </nav>
       )}
     </header>
-  )
+  );
 }
 
-export default Header
+export default Header;

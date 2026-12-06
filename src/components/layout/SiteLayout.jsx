@@ -1,7 +1,7 @@
-import { Outlet } from 'react-router-dom'
-import Footer from './Footer.jsx'
-import FloatingActions from './FloatingActions.jsx'
-import Header from './Header.jsx'
+import { Outlet } from "react-router-dom";
+import Footer from "./Footer.jsx";
+import FloatingActions from "./FloatingActions.jsx";
+import Header from "./Header.jsx";
 
 function SiteLayout() {
   return (
@@ -17,7 +17,7 @@ function SiteLayout() {
       <Footer />
       <FloatingActions />
     </div>
-  )
+  );
 }
 
-export default SiteLayout
+export default SiteLayout;

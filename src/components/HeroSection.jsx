@@ -1,4 +1,4 @@
-import { ArrowDownRight, ArrowUpRight } from 'lucide-react'
+import { ArrowDownRight, ArrowUpRight } from "lucide-react";
 
 function HeroIllustration() {
   return (
@@ -11,7 +11,7 @@ function HeroIllustration() {
         MAKERINDO
       </span>
     </div>
-  )
+  );
 }
 
 function HeroSection() {
@@ -26,13 +26,14 @@ function HeroSection() {
             </p>
             <h1 className="max-w-[620px] font-heading text-[32px] font-extrabold leading-[1.1] tracking-[-0.04em] text-navy sm:text-5xl">
               Build Solution
-              <span className="block text-blue">Without Exception</span>
+              <span className="block text-blue mt-2">Without Exception</span>
             </h1>
             <p className="mt-6 max-w-[610px] text-base leading-7 text-body">
-              We deliver top-notch services to all customer segments, ensuring that products meet
-              the agreed specifications in the domains of Embedded Systems, Websites, Desktop,
-              Mobile Apps, and IoT. Additionally, we offer partnership opportunities for seminars
-              and workshops.
+              As a leading IT consultancy, Makerindo Prima Solusi specializes in
+              Internet of Things (IoT) solutions, providing comprehensive
+              support for mobile, web, and desktop applications. Our expertise
+              is demonstrated through successful collaborations on numerous
+              international projects.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a
@@ -65,21 +66,26 @@ function HeroSection() {
             Dipercaya oleh berbagai segmen
           </p>
           <ul className="flex flex-wrap gap-2.5">
-            {['Industri', 'Pemerintah', 'Militer', 'Edukasi', 'UMKM', 'Agrikultur'].map(
-              (segment) => (
-                <li
-                  key={segment}
-                  className="rounded-full bg-background-light px-4 py-2 text-xs font-semibold text-body"
-                >
-                  {segment}
-                </li>
-              ),
-            )}
+            {[
+              "Industri",
+              "Pemerintah",
+              "Militer",
+              "Edukasi",
+              "UMKM",
+              "Agrikultur",
+            ].map((segment) => (
+              <li
+                key={segment}
+                className="rounded-full bg-background-light px-4 py-2 text-xs font-semibold text-body"
+              >
+                {segment}
+              </li>
+            ))}
           </ul>
         </div>
       </section>
     </>
-  )
+  );
 }
 
-export default HeroSection
+export default HeroSection;

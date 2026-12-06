@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState } from "react";
 import {
   BrainCircuit,
   BookOpen,
@@ -7,26 +7,38 @@ import {
   Factory,
   GraduationCap,
   LayoutGrid,
-} from 'lucide-react'
-import articles from '../data/articles.json'
-import ArticleModal from './ui/ArticleModal.jsx'
-import SectionHeading from './ui/SectionHeading.jsx'
-import formatArticleDate from '../utils/formatArticleDate.js'
+} from "lucide-react";
+import articles from "../data/articles.json";
+import ArticleModal from "./ui/ArticleModal.jsx";
+import SectionHeading from "./ui/SectionHeading.jsx";
+import formatArticleDate from "../utils/formatArticleDate.js";
 
 const articleVisuals = {
-  Manufaktur: { icon: Factory, style: 'bg-blue/5 text-blue' },
-  'Digitalisasi Pendidikan': { icon: GraduationCap, style: 'bg-teal/10 text-navy' },
-  'Human-Centered Engineering': { icon: Building2, style: 'bg-navy/5 text-blue' },
-  'Virtual Reality': { icon: LayoutGrid, style: 'bg-blue/10 text-navy' },
-  'Teknologi Chip': { icon: Cpu, style: 'bg-teal/5 text-blue' },
-  'Artificial Intelligence': { icon: BrainCircuit, style: 'bg-orange/10 text-navy' },
-}
+  Manufaktur: { icon: Factory, style: "bg-blue/5 text-blue" },
+  "Digitalisasi Pendidikan": {
+    icon: GraduationCap,
+    style: "bg-teal/10 text-navy",
+  },
+  "Human-Centered Engineering": {
+    icon: Building2,
+    style: "bg-navy/5 text-blue",
+  },
+  "Virtual Reality": { icon: LayoutGrid, style: "bg-blue/10 text-navy" },
+  "Teknologi Chip": { icon: Cpu, style: "bg-teal/5 text-blue" },
+  "Artificial Intelligence": {
+    icon: BrainCircuit,
+    style: "bg-orange/10 text-navy",
+  },
+};
 
-const articleCategories = ['Semua', ...new Set(articles.map((article) => article.category))]
+const articleCategories = [
+  "Semua",
+  ...new Set(articles.map((article) => article.category)),
+];
 
 function ArticleArtwork({ article }) {
-  const visual = articleVisuals[article.category]
-  const Icon = visual.icon
+  const visual = articleVisuals[article.category];
+  const Icon = visual.icon;
 
   return (
     <div
@@ -46,16 +58,16 @@ function ArticleArtwork({ article }) {
       <div className="absolute bottom-5 right-5 h-2 w-14 rounded-full bg-current/10" />
       <div className="absolute bottom-5 right-[5.25rem] h-2 w-5 rounded-full bg-teal/70" />
     </div>
-  )
+  );
 }
 
 function ArticlesSection() {
-  const [activeCategory, setActiveCategory] = useState('Semua')
-  const [selectedArticle, setSelectedArticle] = useState(null)
+  const [activeCategory, setActiveCategory] = useState("Semua");
+  const [selectedArticle, setSelectedArticle] = useState(null);
   const filteredArticles =
-    activeCategory === 'Semua'
+    activeCategory === "Semua"
       ? articles
-      : articles.filter((article) => article.category === activeCategory)
+      : articles.filter((article) => article.category === activeCategory);
 
   return (
     <section id="artikel" className="bg-white py-16 md:py-12">
@@ -78,8 +90,8 @@ function ArticlesSection() {
               onClick={() => setActiveCategory(category)}
               className={`rounded-full border px-4 py-2 text-sm font-semibold transition ${
                 activeCategory === category
-                  ? 'border-navy bg-navy text-white'
-                  : 'border-border bg-white text-body hover:border-blue hover:text-blue'
+                  ? "border-navy bg-navy text-white"
+                  : "border-border bg-white text-body hover:border-blue hover:text-blue"
               }`}
             >
               {category}
@@ -108,7 +120,9 @@ function ArticlesSection() {
                 <h3 className="mt-4 font-heading text-lg font-bold leading-snug text-navy">
                   {article.title}
                 </h3>
-                <p className="mt-3 line-clamp-3 text-sm leading-6 text-body">{article.excerpt}</p>
+                <p className="mt-3 line-clamp-3 text-sm leading-6 text-body">
+                  {article.excerpt}
+                </p>
                 <button
                   type="button"
                   onClick={() => setSelectedArticle(article)}
@@ -123,9 +137,12 @@ function ArticlesSection() {
           ))}
         </div>
       </div>
-      <ArticleModal article={selectedArticle} onClose={() => setSelectedArticle(null)} />
+      <ArticleModal
+        article={selectedArticle}
+        onClose={() => setSelectedArticle(null)}
+      />
     </section>
-  )
+  );
 }
 
-export default ArticlesSection
+export default ArticlesSection;

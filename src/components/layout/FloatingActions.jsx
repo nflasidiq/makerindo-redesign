@@ -1,4 +1,4 @@
-import { ArrowUp, MessageCircle } from 'lucide-react'
+import { ArrowUp, MessageCircle } from "lucide-react";
 
 function FloatingActions() {
   return (
@@ -18,7 +18,7 @@ function FloatingActions() {
         <ArrowUp size={18} aria-hidden="true" />
       </a>
     </div>
-  )
+  );
 }
 
-export default FloatingActions
+export default FloatingActions;

@@ -1,35 +1,35 @@
-import { useState } from 'react'
-import { ArrowUpRight, ChevronDown } from 'lucide-react'
-import SectionHeading from './ui/SectionHeading.jsx'
+import { useState } from "react";
+import { ArrowUpRight, ChevronDown } from "lucide-react";
+import SectionHeading from "./ui/SectionHeading.jsx";
 
 const faqItems = [
   {
-    id: 'makerindo',
-    question: 'What is Makerindo?',
+    id: "makerindo",
+    question: "What is Makerindo?",
     answer:
-      'Makerindo is an IT company focused on research and development, product development, and system integration.',
+      "Makerindo is an IT company focused on research and development, product development, and system integration.",
   },
   {
-    id: 'location',
-    question: 'Where is Makerindo based?',
-    answer: 'Makerindo was founded in Bandung, Indonesia, on June 6, 2019.',
+    id: "location",
+    question: "Where is Makerindo based?",
+    answer: "Makerindo was founded in Bandung, Indonesia, on June 6, 2019.",
   },
   {
-    id: 'services',
-    question: 'What services does Makerindo offer?',
+    id: "services",
+    question: "What services does Makerindo offer?",
     answer:
-      'Makerindo provides IT consulting, hardware and software research and development, system integration, and learning partnerships. Its competencies include web, desktop, and mobile programming; IoT; embedded systems; UI/UX and product design; and business optimization.',
+      "Makerindo provides IT consulting, hardware and software research and development, system integration, and learning partnerships. Its competencies include web, desktop, and mobile programming; IoT; embedded systems; UI/UX and product design; and business optimization.",
   },
   {
-    id: 'order',
-    question: 'How can I order Makerindo products?',
+    id: "order",
+    question: "How can I order Makerindo products?",
     answer:
-      'Contact Makerindo by email or WhatsApp through the Contact section to ask about a product and its ordering process. Makerindo also lists Toko Makerindo Online among its marketplaces.',
+      "Contact Makerindo by email or WhatsApp through the Contact section to ask about a product and its ordering process. Makerindo also lists Toko Makerindo Online among its marketplaces.",
   },
-]
+];
 
 function FAQSection() {
-  const [openQuestion, setOpenQuestion] = useState(null)
+  const [openQuestion, setOpenQuestion] = useState(null);
 
   return (
     <section id="faq" className="bg-background-light py-16 md:py-12">
@@ -42,7 +42,7 @@ function FAQSection() {
           />
           <div className="space-y-3">
             {faqItems.map((item) => {
-              const isOpen = openQuestion === item.id
+              const isOpen = openQuestion === item.id;
 
               return (
                 <article
@@ -63,7 +63,7 @@ function FAQSection() {
                         size={20}
                         aria-hidden="true"
                         className={`shrink-0 transition-transform duration-300 ease-in-out motion-reduce:transition-none ${
-                          isOpen ? 'rotate-180' : ''
+                          isOpen ? "rotate-180" : ""
                         }`}
                       />
                     </button>
@@ -74,7 +74,9 @@ function FAQSection() {
                     aria-labelledby={`faq-question-${item.id}`}
                     aria-hidden={!isOpen}
                     className={`grid transition-all duration-300 ease-in-out motion-reduce:transition-none ${
-                      isOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'
+                      isOpen
+                        ? "grid-rows-[1fr] opacity-100"
+                        : "grid-rows-[0fr] opacity-0"
                     }`}
                   >
                     <div className="min-h-0 overflow-hidden">
@@ -84,12 +86,14 @@ function FAQSection() {
                     </div>
                   </div>
                 </article>
-              )
+              );
             })}
           </div>
         </div>
         <div className="mt-10 flex flex-col gap-4 rounded-2xl border border-border bg-white p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
-          <p className="font-heading text-lg font-bold text-navy">Still have a question?</p>
+          <p className="font-heading text-lg font-bold text-navy">
+            Still have a question?
+          </p>
           <a
             href="#kontak"
             className="inline-flex min-h-11 items-center justify-center gap-2 self-start rounded-full bg-navy px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue sm:self-auto"
@@ -100,7 +104,7 @@ function FAQSection() {
         </div>
       </div>
     </section>
-  )
+  );
 }
 
-export default FAQSection
+export default FAQSection;

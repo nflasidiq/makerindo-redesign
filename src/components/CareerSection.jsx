@@ -1,31 +1,38 @@
-import { ArrowUpRight, Code2, Cpu, Lightbulb } from 'lucide-react'
-import services from '../data/services.json'
-import SectionHeading from './ui/SectionHeading.jsx'
+import { ArrowUpRight, Code2, Cpu, Lightbulb } from "lucide-react";
+import services from "../data/services.json";
+import SectionHeading from "./ui/SectionHeading.jsx";
 
 const competencyByTitle = new Map(
   services.competencies.map((competency) => [competency.title, competency]),
-)
+);
 
 const careerPaths = [
   {
-    title: 'Software Developer',
-    description: 'Mengembangkan solusi aplikasi web, desktop, atau mobile sesuai kebutuhan pengguna.',
+    title: "Software Developer",
+    description:
+      "Mengembangkan solusi aplikasi web, desktop, atau mobile sesuai kebutuhan pengguna.",
     icon: Code2,
-    competencies: ['Web Programming', 'Desktop Programming', 'Mobile Programming'],
+    competencies: [
+      "Web Programming",
+      "Desktop Programming",
+      "Mobile Programming",
+    ],
   },
   {
-    title: 'IoT & Embedded Systems Engineer',
-    description: 'Merancang solusi yang menghubungkan perangkat embedded dengan sistem Internet of Things.',
+    title: "IoT & Embedded Systems Engineer",
+    description:
+      "Merancang solusi yang menghubungkan perangkat embedded dengan sistem Internet of Things.",
     icon: Cpu,
-    competencies: ['Internet of Things', 'Embedded System'],
+    competencies: ["Internet of Things (IoT)", "Embedded System"],
   },
   {
-    title: 'Product & UI/UX Designer',
-    description: 'Merancang produk digital dengan memperhatikan kebutuhan pengguna dan tujuan bisnis.',
+    title: "Product & UI/UX Designer",
+    description:
+      "Merancang produk digital dengan memperhatikan kebutuhan pengguna dan tujuan bisnis.",
     icon: Lightbulb,
-    competencies: ['Design UI/UX', 'Product Design', 'Business Optimization'],
+    competencies: ["UI/UX Design", "Product Design", "Business Optimization"],
   },
-]
+];
 
 function CareerSection() {
   return (
@@ -33,12 +40,12 @@ function CareerSection() {
       <div className="mx-auto max-w-7xl px-4 md:px-6">
         <SectionHeading
           eyebrow="Karir"
-          title="Tumbuh bersama teknologi"
+          title="Tumbuh Bersama Teknologi"
           description="Saat ini belum ada lowongan aktif. Tiga posisi berikut adalah contoh jalur karier berdasarkan kompetensi Makerindo, bukan informasi rekrutmen."
         />
         <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {careerPaths.map((career) => {
-            const Icon = career.icon
+            const Icon = career.icon;
 
             return (
               <article
@@ -54,13 +61,15 @@ function CareerSection() {
                 <h3 className="mt-2 font-heading text-lg font-bold leading-snug text-navy sm:text-xl">
                   {career.title}
                 </h3>
-                <p className="mt-3 text-sm leading-7 text-body">{career.description}</p>
+                <p className="mt-3 text-sm leading-7 text-body">
+                  {career.description}
+                </p>
                 <ul
                   className="mt-5 flex flex-wrap gap-2"
                   aria-label={`Kompetensi untuk ${career.title}`}
                 >
                   {career.competencies.map((title) => {
-                    const competency = competencyByTitle.get(title)
+                    const competency = competencyByTitle.get(title);
 
                     return (
                       <li
@@ -69,7 +78,7 @@ function CareerSection() {
                       >
                         {competency.title}
                       </li>
-                    )
+                    );
                   })}
                 </ul>
                 <div className="mt-auto pt-6">
@@ -83,12 +92,12 @@ function CareerSection() {
                   </a>
                 </div>
               </article>
-            )
+            );
           })}
         </div>
       </div>
     </section>
-  )
+  );
 }
 
-export default CareerSection
+export default CareerSection;

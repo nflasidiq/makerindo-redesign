@@ -12,15 +12,17 @@ import {
   Radio,
   Settings2,
   Smartphone,
-} from 'lucide-react'
-import services from '../data/services.json'
-import SectionHeading from './ui/SectionHeading.jsx'
+  BrainCircuit,
+} from "lucide-react";
+import services from "../data/services.json";
+import SectionHeading from "./ui/SectionHeading.jsx";
 
 const businessIcons = {
   consultant: Lightbulb,
-  developer: Cpu,
+  developer: Code2,
   learning: GraduationCap,
-}
+  research: BrainCircuit,
+};
 
 const competencyIcons = {
   code: Code2,
@@ -31,14 +33,14 @@ const competencyIcons = {
   design: LayoutGrid,
   product: Package,
   optimization: Settings2,
-}
+};
 
 const processIcons = {
   consultation: MessageCircle,
   research: Lightbulb,
   development: Code2,
   handover: CheckCircle2,
-}
+};
 
 function ServicesSection() {
   return (
@@ -51,10 +53,12 @@ function ServicesSection() {
         />
         <div className="mt-10 grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:items-start">
           <div>
-            <h3 className="font-heading text-xl font-bold text-navy">Core Business</h3>
+            <h3 className="font-heading text-xl font-bold text-navy">
+              Core Business
+            </h3>
             <div className="mt-5 grid gap-5">
               {services.coreBusiness.map((business, index) => {
-                const Icon = businessIcons[business.icon]
+                const Icon = businessIcons[business.icon];
 
                 return (
                   <article
@@ -78,7 +82,7 @@ function ServicesSection() {
                       </span>
                     </div>
                   </article>
-                )
+                );
               })}
             </div>
           </div>
@@ -87,10 +91,12 @@ function ServicesSection() {
             id="kompetensi"
             className="border-t border-border pt-8 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0"
           >
-            <h3 className="font-heading text-xl font-bold text-navy">8 Kompetensi Utama</h3>
+            <h3 className="font-heading text-xl font-bold text-navy">
+              8 Kompetensi Utama
+            </h3>
             <div className="mt-6 grid gap-4 sm:grid-cols-2">
               {services.competencies.map((service) => {
-                const Icon = competencyIcons[service.icon]
+                const Icon = competencyIcons[service.icon];
 
                 return (
                   <article
@@ -104,14 +110,14 @@ function ServicesSection() {
                       {service.title}
                     </h4>
                   </article>
-                )
+                );
               })}
             </div>
           </div>
         </div>
       </div>
     </section>
-  )
+  );
 }
 
-export default ServicesSection
+export default ServicesSection;

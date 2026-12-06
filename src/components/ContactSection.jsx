@@ -1,5 +1,5 @@
-import { ArrowRight, ArrowUpRight } from 'lucide-react'
-import SectionHeading from './ui/SectionHeading.jsx'
+import { ArrowRight, ArrowUpRight } from "lucide-react";
+import SectionHeading from "./ui/SectionHeading.jsx";
 
 function ContactSection() {
   return (
@@ -46,29 +46,32 @@ function ContactSection() {
             <form
               className="mt-7 space-y-5"
               onSubmit={(event) => {
-                event.preventDefault()
-                const formData = new FormData(event.currentTarget)
-                const name = formData.get('name')
-                const email = formData.get('email')
-                const company = formData.get('company') || '-'
-                const need = formData.get('need')
-                const message = formData.get('message')
-                const subject = `Kebutuhan ${need} - ${name}`
+                event.preventDefault();
+                const formData = new FormData(event.currentTarget);
+                const name = formData.get("name");
+                const email = formData.get("email");
+                const company = formData.get("company") || "-";
+                const need = formData.get("need");
+                const message = formData.get("message");
+                const subject = `Kebutuhan ${need} - ${name}`;
                 const body = [
                   `Nama: ${name}`,
                   `Email: ${email}`,
                   `Perusahaan: ${company}`,
                   `Jenis Kebutuhan: ${need}`,
-                  '',
-                  'Pesan:',
+                  "",
+                  "Pesan:",
                   message,
-                ].join('\n')
+                ].join("\n");
 
-                window.location.href = `mailto:makerdotindo@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
+                window.location.href = `mailto:makerdotindo@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
               }}
             >
               <div>
-                <label htmlFor="contact-name" className="mb-2 block text-sm font-semibold text-navy">
+                <label
+                  htmlFor="contact-name"
+                  className="mb-2 block text-sm font-semibold text-navy"
+                >
                   Nama
                 </label>
                 <input
@@ -81,7 +84,10 @@ function ContactSection() {
                 />
               </div>
               <div>
-                <label htmlFor="contact-email" className="mb-2 block text-sm font-semibold text-navy">
+                <label
+                  htmlFor="contact-email"
+                  className="mb-2 block text-sm font-semibold text-navy"
+                >
                   Email
                 </label>
                 <input
@@ -94,8 +100,12 @@ function ContactSection() {
                 />
               </div>
               <div>
-                <label htmlFor="contact-company" className="mb-2 block text-sm font-semibold text-navy">
-                  Perusahaan <span className="font-normal text-muted">(opsional)</span>
+                <label
+                  htmlFor="contact-company"
+                  className="mb-2 block text-sm font-semibold text-navy"
+                >
+                  Perusahaan{" "}
+                  <span className="font-normal text-muted">(opsional)</span>
                 </label>
                 <input
                   id="contact-company"
@@ -106,7 +116,10 @@ function ContactSection() {
                 />
               </div>
               <div>
-                <label htmlFor="contact-need" className="mb-2 block text-sm font-semibold text-navy">
+                <label
+                  htmlFor="contact-need"
+                  className="mb-2 block text-sm font-semibold text-navy"
+                >
                   Jenis Kebutuhan
                 </label>
                 <select
@@ -126,7 +139,10 @@ function ContactSection() {
                 </select>
               </div>
               <div>
-                <label htmlFor="contact-message" className="mb-2 block text-sm font-semibold text-navy">
+                <label
+                  htmlFor="contact-message"
+                  className="mb-2 block text-sm font-semibold text-navy"
+                >
                   Pesan
                 </label>
                 <textarea
@@ -139,8 +155,8 @@ function ContactSection() {
                 />
               </div>
               <p className="text-xs leading-5 text-muted">
-                Tombol ini membuka aplikasi email Anda. Pesan belum terkirim sampai Anda
-                mengirimkannya dari aplikasi tersebut.
+                Tombol ini membuka aplikasi email Anda. Pesan belum terkirim
+                sampai Anda mengirimkannya dari aplikasi tersebut.
               </p>
               <button
                 type="submit"
@@ -153,12 +169,15 @@ function ContactSection() {
           </div>
 
           <aside className="rounded-2xl border border-border bg-white p-6 shadow-card sm:p-8">
-            <h3 className="font-heading text-xl font-bold text-navy">Informasi Kontak</h3>
+            <h3 className="font-heading text-xl font-bold text-navy">
+              Informasi Kontak
+            </h3>
             <div className="mt-6 space-y-5 text-sm leading-6">
               <div>
                 <h4 className="font-semibold text-navy">Alamat</h4>
                 <address className="mt-1 not-italic text-body">
-                  Pesona Ciganitri Blk. A39 Cipagalo, Bojongsoang, Kabupaten Bandung
+                  Pesona Ciganitri Blk. A39 Cipagalo, Bojongsoang, Kabupaten
+                  Bandung
                 </address>
               </div>
               <div>
@@ -191,10 +210,12 @@ function ContactSection() {
                 </a>
               </div>
               <div>
-                <h4 className="font-semibold text-navy">Media dan Marketplace</h4>
+                <h4 className="font-semibold text-navy">
+                  Media dan Marketplace
+                </h4>
                 <p className="mt-1 text-body">
-                  LinkedIn: Makerindo Prima Solusi · Instagram: @makerdotindo · YouTube: Makerindo
-                  · Tokopedia: Toko Makerindo Online
+                  LinkedIn: Makerindo Prima Solusi · Instagram: @makerdotindo ·
+                  YouTube: Makerindo · Tokopedia: Toko Makerindo Online
                 </p>
               </div>
             </div>
@@ -209,7 +230,7 @@ function ContactSection() {
         </div>
       </div>
     </section>
-  )
+  );
 }
 
-export default ContactSection
+export default ContactSection;

@@ -1,5 +1,5 @@
-import projects from '../data/projects.json'
-import SectionHeading from './ui/SectionHeading.jsx'
+import projects from "../data/projects.json";
+import SectionHeading from "./ui/SectionHeading.jsx";
 
 function ProjectsSection() {
   return (
@@ -13,15 +13,17 @@ function ProjectsSection() {
           />
           <div className="mx-auto grid w-full max-w-md grid-cols-3 gap-4 border-t border-border pt-6 text-center lg:mx-0 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
             {[
-              { value: '81+', label: 'Project' },
-              { value: '63+', label: 'Client' },
-              { value: '9+', label: 'Partner' },
+              { value: "81+", label: "Project" },
+              { value: "63+", label: "Client" },
+              { value: "9+", label: "Partner" },
             ].map((stat) => (
               <div key={stat.label}>
                 <p className="font-heading text-2xl font-extrabold tracking-tight text-navy">
                   {stat.value}
                 </p>
-                <p className="mt-1 text-xs font-medium text-muted">{stat.label}</p>
+                <p className="mt-1 text-xs font-medium text-muted">
+                  {stat.label}
+                </p>
               </div>
             ))}
           </div>
@@ -32,17 +34,21 @@ function ProjectsSection() {
               key={project.label}
               className="flex items-center justify-between gap-4 rounded-2xl border border-border bg-background-light p-5 shadow-card sm:p-6"
             >
-              <h3 className="font-heading text-base font-bold text-navy">{project.label}</h3>
+              <h3 className="font-heading text-base font-bold text-navy">
+                {project.label}
+              </h3>
               <p className="shrink-0 font-heading text-2xl font-extrabold text-blue">
                 {project.count}
-                <span className="ml-1 text-xs font-semibold text-muted">project</span>
+                <span className="ml-1 text-xs font-semibold text-muted">
+                  project
+                </span>
               </p>
             </li>
           ))}
         </ul>
       </div>
     </section>
-  )
+  );
 }
 
-export default ProjectsSection
+export default ProjectsSection;

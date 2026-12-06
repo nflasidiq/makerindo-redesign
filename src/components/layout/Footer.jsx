@@ -1,20 +1,20 @@
-import { ArrowUpRight, CircuitBoard, Mail, MapPin, Phone } from 'lucide-react'
+import { ArrowUpRight, CircuitBoard, Mail, MapPin, Phone } from "lucide-react";
 
 const footerLinks = [
-  { label: 'Tentang Makerindo', href: '#tentang' },
-  { label: 'Layanan', href: '#layanan' },
-  { label: 'Produk', href: '#produk' },
-  { label: 'Proyek', href: '#proyek' },
-  { label: 'Artikel', href: '#artikel' },
-]
+  { label: "Tentang Makerindo", href: "#tentang" },
+  { label: "Layanan", href: "#layanan" },
+  { label: "Produk", href: "#produk" },
+  { label: "Proyek", href: "#proyek" },
+  { label: "Artikel", href: "#artikel" },
+];
 
 const serviceLinks = [
-  'Web Programming',
-  'Desktop Programming',
-  'Mobile Programming',
-  'Internet of Things',
-  'Embedded System',
-]
+  "Web Programming",
+  "Desktop Programming",
+  "Mobile Programming",
+  "Internet of Things",
+  "Embedded System",
+];
 
 function Footer() {
   return (
@@ -33,8 +33,9 @@ function Footer() {
             Build Solution Without Exception
           </p>
           <p className="mt-3 max-w-xs text-sm leading-7 text-white/65">
-            Makerindo adalah perusahaan IT yang berfokus pada R&amp;D, pengembangan dan produk,
-            integrasi sistem. Makerindo didirikan pada 6 Juni 2019 di Bandung.
+            Makerindo adalah perusahaan IT yang berfokus pada R&amp;D,
+            pengembangan dan produk, integrasi sistem. Makerindo didirikan pada
+            6 Juni 2019 di Bandung.
           </p>
         </div>
 
@@ -75,15 +76,26 @@ function Footer() {
           <h2 className="font-heading text-sm font-bold">Kontak</h2>
           <ul className="mt-4 space-y-3 text-sm leading-6 text-white/65">
             <li className="flex gap-3">
-              <MapPin className="mt-1 shrink-0 text-teal" size={16} aria-hidden="true" />
-              <span>Pesona Ciganitri Blk. A39 Cipagalo, Bojongsoang, Kabupaten Bandung</span>
+              <MapPin
+                className="mt-1 shrink-0 text-teal"
+                size={16}
+                aria-hidden="true"
+              />
+              <span>
+                Pesona Ciganitri Blk. A39 Cipagalo, Bojongsoang, Kabupaten
+                Bandung
+              </span>
             </li>
             <li>
               <a
                 href="mailto:makerdotindo@gmail.com"
                 className="flex items-center gap-3 transition hover:text-teal"
               >
-                <Mail className="shrink-0 text-teal" size={16} aria-hidden="true" />
+                <Mail
+                  className="shrink-0 text-teal"
+                  size={16}
+                  aria-hidden="true"
+                />
                 makerdotindo@gmail.com
               </a>
             </li>
@@ -92,12 +104,19 @@ function Footer() {
                 href="https://wa.me/628111516865286"
                 className="flex items-center gap-3 transition hover:text-teal"
               >
-                <Phone className="shrink-0 text-teal" size={16} aria-hidden="true" />
+                <Phone
+                  className="shrink-0 text-teal"
+                  size={16}
+                  aria-hidden="true"
+                />
                 +62 811-151-686-5286
               </a>
             </li>
             <li className="pl-7">
-              <a href="https://www.makerindo.co.id/" className="transition hover:text-teal">
+              <a
+                href="https://www.makerindo.co.id/"
+                className="transition hover:text-teal"
+              >
                 makerindo.co.id
               </a>
             </li>
@@ -114,7 +133,7 @@ function Footer() {
         </div>
       </div>
     </footer>
-  )
+  );
 }
 
-export default Footer
+export default Footer;

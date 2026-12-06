@@ -1,12 +1,12 @@
-import { CircuitBoard, Package, Sprout } from 'lucide-react'
-import products from '../data/products.json'
-import SectionHeading from './ui/SectionHeading.jsx'
+import { CircuitBoard, Package, Sprout } from "lucide-react";
+import products from "../data/products.json";
+import SectionHeading from "./ui/SectionHeading.jsx";
 
 const productIcons = {
   trainer: CircuitBoard,
   agriculture: Sprout,
   farming: Sprout,
-}
+};
 
 function ProductsSection() {
   return (
@@ -21,7 +21,7 @@ function ProductsSection() {
         </div>
         <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {products.map((product) => {
-            const Icon = productIcons[product.icon]
+            const Icon = productIcons[product.icon];
 
             return (
               <article
@@ -44,7 +44,9 @@ function ProductsSection() {
                       </span>
                     )}
                   </div>
-                  <p className="mt-3 text-sm leading-7 text-body">{product.description}</p>
+                  <p className="mt-3 text-sm leading-7 text-body">
+                    {product.description}
+                  </p>
                   <ul className="mt-5 flex flex-wrap gap-2">
                     {product.tags.map((tag) => (
                       <li
@@ -57,12 +59,12 @@ function ProductsSection() {
                   </ul>
                 </div>
               </article>
-            )
+            );
           })}
         </div>
       </div>
     </section>
-  )
+  );
 }
 
-export default ProductsSection
+export default ProductsSection;
