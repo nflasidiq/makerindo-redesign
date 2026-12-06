@@ -14,6 +14,7 @@ function Footer() {
   const { t } = useTranslation();
   const { services } = useLocalizedData();
   const serviceLinks = services.competencies.slice(0, 5);
+  const currentYear = new Date().getFullYear();
 
   return (
     <footer className="bg-navy text-white">
@@ -129,8 +130,8 @@ function Footer() {
         </div>
       </div>
       <div className="border-t border-white/10">
-        <div className="mx-auto max-w-7xl px-4 py-5 text-xs text-white/50 md:px-6">
-          PT Makerindo Prima Solusi
+        <div className="text-center mx-auto max-w-7xl px-4 py-5 text-xs text-white/50 md:px-6">
+          Copyright © {currentYear} PT Makerindo Prima Solusi
         </div>
       </div>
     </footer>
