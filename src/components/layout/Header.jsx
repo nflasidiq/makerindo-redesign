@@ -212,18 +212,62 @@ function Header() {
           <ArrowUpRight size={16} aria-hidden="true" />
         </a>
 
-        <button
-          type="button"
-          className="flex h-11 w-11 items-center justify-center rounded-full border border-border text-navy transition hover:bg-background-light lg:hidden"
-          aria-label={
-            menuOpen ? t("header.closeMenu") : t("header.openMenu")
-          }
-          aria-expanded={menuOpen}
-          aria-controls="mobile-navigation"
-          onClick={() => setMenuOpen((isOpen) => !isOpen)}
-        >
-          {menuOpen ? <X size={20} /> : <Menu size={20} />}
-        </button>
+        <div className="flex items-center gap-2 lg:hidden">
+          <div ref={mobileLanguageRef} className="relative">
+            <button
+              type="button"
+              aria-label={t("header.language")}
+              aria-expanded={languageMenuOpen}
+              aria-controls="mobile-language-menu"
+              aria-haspopup="true"
+              onClick={() =>
+                setOpenDropdown((current) =>
+                  current === "language" ? null : "language",
+                )
+              }
+              className="inline-flex h-11 items-center gap-1 rounded-full border border-border px-3 text-sm font-medium text-body transition hover:bg-background-light hover:text-blue"
+            >
+              {(i18n.resolvedLanguage ?? "id").toUpperCase()}
+              <ChevronDown
+                size={16}
+                aria-hidden="true"
+                className={`transition-transform duration-200 ${
+                  languageMenuOpen ? "rotate-180" : ""
+                }`}
+              />
+            </button>
+            {languageMenuOpen && (
+              <div
+                id="mobile-language-menu"
+                className="absolute right-0 top-full z-50 mt-2 min-w-20 rounded-xl border border-border bg-white p-2 shadow-soft"
+              >
+                {["id", "en"].map((language) => (
+                  <button
+                    key={language}
+                    type="button"
+                    aria-pressed={i18n.resolvedLanguage === language}
+                    onClick={() => changeLanguage(language)}
+                    className="block w-full rounded-lg px-3 py-2 text-left text-sm font-medium uppercase text-body transition hover:bg-background-light hover:text-blue"
+                  >
+                    {language}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+          <button
+            type="button"
+            className="flex h-11 w-11 items-center justify-center rounded-full border border-border text-navy transition hover:bg-background-light"
+            aria-label={
+              menuOpen ? t("header.closeMenu") : t("header.openMenu")
+            }
+            aria-expanded={menuOpen}
+            aria-controls="mobile-navigation"
+            onClick={() => setMenuOpen((isOpen) => !isOpen)}
+          >
+            {menuOpen ? <X size={20} /> : <Menu size={20} />}
+          </button>
+        </div>
       </div>
 
       {menuOpen && (
@@ -271,45 +315,6 @@ function Header() {
                     className="block rounded-lg py-2 text-sm text-body transition hover:text-blue"
                     onClick={closeMenu}
                   />
-                </div>
-              )}
-            </div>
-            <div ref={mobileLanguageRef} className="border-b border-border/70">
-              <button
-                type="button"
-                aria-label={t("header.language")}
-                aria-expanded={languageMenuOpen}
-                aria-controls="mobile-language-menu"
-                aria-haspopup="true"
-                onClick={() =>
-                  setOpenDropdown((current) =>
-                    current === "language" ? null : "language",
-                  )
-                }
-                className="flex w-full items-center justify-between py-3 text-left text-sm font-medium text-body"
-              >
-                {(i18n.resolvedLanguage ?? "id").toUpperCase()}
-                <ChevronDown
-                  size={16}
-                  aria-hidden="true"
-                  className={`transition-transform duration-200 ${
-                    languageMenuOpen ? "rotate-180" : ""
-                  }`}
-                />
-              </button>
-              {languageMenuOpen && (
-                <div id="mobile-language-menu" className="pb-2 pl-4">
-                  {["id", "en"].map((language) => (
-                    <button
-                      key={language}
-                      type="button"
-                      aria-pressed={i18n.resolvedLanguage === language}
-                      onClick={() => changeLanguage(language)}
-                      className="block rounded-lg py-2 text-sm font-medium uppercase text-body transition hover:text-blue"
-                    >
-                      {language}
-                    </button>
-                  ))}
                 </div>
               )}
             </div>
