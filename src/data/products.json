@@ -8,14 +8,14 @@
   },
   {
     "name": "NutriPINT / Nutriferads",
-    "description": "Aplikasi mobile untuk pertanian presisi, kontrol dan pemantauan tanaman dengan node IoT, komputasi tepi, dan pembelajaran mesin.",
-    "tags": ["IoT", "Komputasi Tepi", "Pembelajaran Mesin"],
+    "description": "Aplikasi mobile untuk pertanian presisi, kontrol dan pemantauan tanaman dengan node IoT, edge computing, and machine learning.",
+    "tags": ["IoT", "Edge Computing", "Machine Learning"],
     "icon": "agriculture"
   },
   {
     "name": "Bitanic",
-    "description": "Aplikasi mobile untuk pertanian presisi yang menggunakan IoT, komputasi tepi, dan pembelajaran mesin.",
-    "tags": ["IoT", "Komputasi Tepi", "Pembelajaran Mesin"],
+    "description": "Aplikasi mobile untuk pertanian presisi yang menggunakan IoT, edge computing, and machine learning.",
+    "tags": ["IoT", "Edge Computing", "Machine Learning"],
     "icon": "farming"
   }
 ]
