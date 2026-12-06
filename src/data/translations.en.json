@@ -218,6 +218,8 @@
     }
   },
   "floating": {
+    "enableDarkMode": "Enable dark mode",
+    "enableLightMode": "Enable light mode",
     "whatsApp": "Contact Makerindo via WhatsApp",
     "backToTop": "Back to top"
   }
