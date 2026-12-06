@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, ChevronDown, Menu, X } from "lucide-react";
 import makerindoLogo from "../../assets/images/Makerindo-Logo.png";
 
@@ -48,6 +48,34 @@ function DownloadLinks({ className, onClick }) {
 function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [downloadMenuOpen, setDownloadMenuOpen] = useState(false);
+  const desktopDownloadRef = useRef(null);
+  const mobileDownloadRef = useRef(null);
+
+  useEffect(() => {
+    if (!downloadMenuOpen) return undefined;
+
+    function handlePointerDown(event) {
+      const target = event.target;
+      const isInsideDesktopMenu = desktopDownloadRef.current?.contains(target);
+      const isInsideMobileMenu = mobileDownloadRef.current?.contains(target);
+
+      if (!isInsideDesktopMenu && !isInsideMobileMenu) {
+        setDownloadMenuOpen(false);
+      }
+    }
+
+    function handleKeyDown(event) {
+      if (event.key === "Escape") setDownloadMenuOpen(false);
+    }
+
+    document.addEventListener("pointerdown", handlePointerDown);
+    document.addEventListener("keydown", handleKeyDown);
+
+    return () => {
+      document.removeEventListener("pointerdown", handlePointerDown);
+      document.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [downloadMenuOpen]);
 
   function closeMenu() {
     setMenuOpen(false);
@@ -79,16 +107,13 @@ function Header() {
               {item.label}
             </a>
           ))}
-          <div className="relative">
+          <div ref={desktopDownloadRef} className="relative">
             <button
               type="button"
               aria-expanded={downloadMenuOpen}
               aria-controls="desktop-download-menu"
               aria-haspopup="true"
               onClick={() => setDownloadMenuOpen((isOpen) => !isOpen)}
-              onKeyDown={(event) => {
-                if (event.key === "Escape") setDownloadMenuOpen(false);
-              }}
               className="inline-flex items-center gap-1 text-sm font-medium text-body transition hover:text-blue"
             >
               Unduh
@@ -103,7 +128,7 @@ function Header() {
             {downloadMenuOpen && (
               <div
                 id="desktop-download-menu"
-                className="absolute right-0 top-full z-50 mt-3 min-w-52 rounded-xl border border-border bg-white p-2 shadow-soft"
+                className="absolute left-0 top-full z-50 mt-3 min-w-52 rounded-xl border border-border bg-white p-2 shadow-soft"
               >
                 <DownloadLinks
                   className="block rounded-lg px-3 py-2 text-sm text-body transition hover:bg-background-light hover:text-blue"
@@ -151,7 +176,7 @@ function Header() {
                 {item.label}
               </a>
             ))}
-            <div className="border-b border-border/70">
+            <div ref={mobileDownloadRef} className="border-b border-border/70">
               <button
                 type="button"
                 aria-expanded={downloadMenuOpen}
