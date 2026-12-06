@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { ArrowUpRight, CircuitBoard, Menu, X } from "lucide-react";
+import { ArrowUpRight, Menu, X } from "lucide-react";
+import makerindoLogo from "../../assets/images/Makerindo-Logo.png";
 
 const navigation = [
   { label: "Beranda", href: "#beranda" },
@@ -28,12 +29,7 @@ function Header() {
           aria-label="Makerindo, ke beranda"
           onClick={closeMenu}
         >
-          <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-navy text-teal">
-            <CircuitBoard size={22} strokeWidth={1.8} aria-hidden="true" />
-          </span>
-          <span className="font-heading text-lg font-extrabold tracking-[-0.04em]">
-            MAKERINDO
-          </span>
+          <img src={makerindoLogo} alt="Makerindo" className="h-10 w-auto" />
         </a>
 
         <nav
